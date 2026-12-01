@@ -2,6 +2,16 @@
   "version": 1,
   "reports": [
     {
+      "url": "/territorio/el-nino-inundaciones/",
+      "title": "El Niño y el riesgo de inundación en Buenos Aires",
+      "subtitle": "Cuencas, barrios y recursos para el verano 2026–2027",
+      "description": "Cuencas, inundaciones históricas y barrios populares del sur. Mapa de áreas de prevención, obras, guardias y recursos por comuna.",
+      "kind": "Informe territorial · Diciembre de 2026",
+      "period": "2026-12-01",
+      "cover": "/territorio/el-nino-inundaciones/portada.png",
+      "pdf": "/territorio/el-nino-inundaciones/Informe-CEPOES.pdf"
+    },
+    {
       "url": "/publicaciones/informe-coyuntura-02-octubre-2026/",
       "title": "Producción y empleo bajo presión",
       "subtitle": "Análisis del sector real | Segundo cuatrimestre 2026",

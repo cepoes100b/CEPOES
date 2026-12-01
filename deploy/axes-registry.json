@@ -58,6 +58,25 @@
   ],
   "groups": [
     {
+      "id": "riesgo-hidrico",
+      "title": "Inundaciones y riesgo hídrico",
+      "summary": "Cuencas, inundaciones históricas y barrios populares del sur. Mapa de áreas de prevención, obras, guardias y recursos por comuna.",
+      "themes": [
+        "ambiente-y-movilidad",
+        "vivienda-y-habitat"
+      ],
+      "axes": [
+        "territorio"
+      ],
+      "links": [
+        {
+          "url": "/territorio/el-nino-inundaciones/",
+          "label": "Informe y mapa por barrio",
+          "title": "El Niño y el riesgo de inundación en Buenos Aires"
+        }
+      ]
+    },
+    {
       "id": "salud-mental",
       "title": "Salud mental",
       "summary": "Datos, red de atención, informe completo y prevención del suicidio.",

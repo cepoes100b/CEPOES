@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generado_en": "2026-11-27T22:33:13.415022+00:00",
+  "generado_en": "2026-12-01T04:24:44.418052+00:00",
   "persona": "Claudia Negri",
   "anio": 2026,
   "auditoria_confirmada": true,
@@ -9,39 +9,39 @@
     "anio": 2026,
     "completo": true,
     "limite_solicitado": 10000,
-    "fecha_mas_antigua_obtenida": "2024-03-20",
-    "fecha_mas_reciente_obtenida": "2026-11-27",
-    "ids_del_anio_en_ventana": 3768,
-    "ids_revisados_acumulados": 3768,
+    "fecha_mas_antigua_obtenida": "2024-03-25",
+    "fecha_mas_reciente_obtenida": "2026-11-30",
+    "ids_del_anio_en_ventana": 3790,
+    "ids_revisados_acumulados": 3790,
     "fichas_fallidas_en_corrida": []
   },
   "resumen": {
-    "expedientes_seguimiento_institucional": 255,
-    "expedientes_auditados": 255,
+    "expedientes_seguimiento_institucional": 256,
+    "expedientes_auditados": 256,
     "autoría_principal": 49,
-    "coautoría": 206,
-    "fichas_oficiales_completas": 255,
+    "coautoría": 207,
+    "fichas_oficiales_completas": 256,
     "con_evidencia_sancion": 107,
     "problemas": 0
   },
   "por_tipo": {
     "DECLARACION": 106,
-    "RESOLUCION": 82,
+    "RESOLUCION": 83,
     "LEY": 67
   },
   "por_estado_actual": {
-    "en_comision": 131,
+    "en_comision": 129,
     "archivado": 95,
     "sancionado": 22,
+    "ingresado": 4,
     "con_dictamen": 3,
-    "ingresado": 3,
-    "despacho": 1
+    "despacho": 3
   },
   "por_etapa_ciclo": {
-    "en_comision": 134,
+    "en_comision": 133,
     "archivado": 95,
     "sancionado": 22,
-    "con_dictamen": 4
+    "con_dictamen": 6
   },
   "control_832_2026": {
     "encontrados": 1,
@@ -105,6 +105,51 @@
   "problemas": [],
   "expedientes": [
     {
+      "id_expediente": "143351",
+      "numero": "3711-D-2026",
+      "fecha_ingreso": "2026-11-30T11:20:51",
+      "sumario": "INFORMES REFERIDOS A LA MUERTE DE PRISCILA ROMERO, OCURRIDA EL 28 DE NOVIEMBRE DE 2026,MIENTRAS SE ENCONTRABA DETENIDA BAJO CUSTODIA DE LA POLICÍA DE LA CIUDAD",
+      "rol_claudia": "coautora",
+      "rol_recalculado": "coautora",
+      "autoría_confirmada": true,
+      "rol_consistente": true,
+      "autores": [
+        "FREIRE, VICTORIA",
+        "BIELLI, MARÍA",
+        "FERREÑO, CLAUDIO AMÉRICO",
+        "GONZÁLEZ, ANDREA MARIANA",
+        "LA BLUNDA, ANDRÉS",
+        "LAMMENS , MATÍAS",
+        "MOCHI, FEDERICO",
+        "MODARELLI, JUAN PABLO",
+        "NEGRI, CLAUDIA",
+        "NEIRA, CLAUDIA",
+        "SALVATIERRA, ALEJANDRO"
+      ],
+      "cantidad_autores": 11,
+      "tipo_oficial": "RESOLUCION",
+      "estado_actual": "ingresado",
+      "etapa_ciclo": "en_comision",
+      "ubicacion": "MEP",
+      "giros": [
+        "(GIRO AUN NO ASIGNADO)"
+      ],
+      "ultimo_movimiento": {
+        "fecha": "2026-11-30",
+        "oficina": "MEP",
+        "descripcion": "SUMARIO CONFECCIONADO. ESPERANDO A SER ENVIADO A DGDP"
+      },
+      "evidencia_sancion": false,
+      "fuentes_sancion": [],
+      "fuentes_captura": [
+        "radar_ingresos",
+        "seguimiento_institucional"
+      ],
+      "ficha_oficial_completa": true,
+      "url_expediente": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=143351",
+      "es_832_2026": false
+    },
+    {
       "id_expediente": "143314",
       "numero": "3675-D-2026",
       "fecha_ingreso": "2026-11-25T15:54:22",
@@ -139,9 +184,9 @@
         "SEGURIDAD"
       ],
       "ultimo_movimiento": {
-        "fecha": "2026-11-26",
+        "fecha": "2026-11-30",
         "oficina": "SEGURIDAD",
-        "descripcion": "EN COMISION (ESPERANDO RECEPCION)"
+        "descripcion": "EN COMISION"
       },
       "evidencia_sancion": false,
       "fuentes_sancion": [],
@@ -386,16 +431,16 @@
       ],
       "cantidad_autores": 17,
       "tipo_oficial": "DECLARACION",
-      "estado_actual": "en_comision",
-      "etapa_ciclo": "en_comision",
-      "ubicacion": "DISCAPACIDAD",
+      "estado_actual": "despacho",
+      "etapa_ciclo": "con_dictamen",
+      "ubicacion": "DGDP",
       "giros": [
         "DISCAPACIDAD"
       ],
       "ultimo_movimiento": {
-        "fecha": "2026-11-24",
-        "oficina": "DISCAPACIDAD",
-        "descripcion": "EN COMISION"
+        "fecha": "2026-11-30",
+        "oficina": "DGDP",
+        "descripcion": "DESPACHO ESPERANDO NUMERACION (ESPERANDO RECEPCION)"
       },
       "evidencia_sancion": false,
       "fuentes_sancion": [],
@@ -944,16 +989,16 @@
       ],
       "cantidad_autores": 14,
       "tipo_oficial": "DECLARACION",
-      "estado_actual": "en_comision",
-      "etapa_ciclo": "en_comision",
-      "ubicacion": "TURISMO Y DEPORTES",
+      "estado_actual": "despacho",
+      "etapa_ciclo": "con_dictamen",
+      "ubicacion": "DGDP",
       "giros": [
         "TURISMO Y DEPORTES"
       ],
       "ultimo_movimiento": {
-        "fecha": "2026-10-19",
-        "oficina": "TURISMO Y DEPORTES",
-        "descripcion": "EN COMISION"
+        "fecha": "2026-11-30",
+        "oficina": "DGDP",
+        "descripcion": "DESPACHO ESPERANDO NUMERACION (ESPERANDO RECEPCION)"
       },
       "evidencia_sancion": false,
       "fuentes_sancion": [],

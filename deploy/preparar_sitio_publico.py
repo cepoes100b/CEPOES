@@ -572,6 +572,7 @@ def home_publications_hero() -> str:
             + f'<{title_tag}><a href="{esc(item["url"])}">{esc(item["title"])}</a></{title_tag}>'
             + f'<p>{esc(summary)}</p><a class="home-publication-link" href="{esc(item["url"])}">Leer publicación →</a></div></article>')
     return ('<header class="hero home-hero home-publications-hero"><div class="wrap">'
+        '<section class="home-budget-panel" aria-labelledby="portada-inundaciones"><div><span class="eyebrow">Guía vecinal · El Niño</span><h2 id="portada-inundaciones">Inundaciones en tu barrio</h2><p>Qué hacer si entra agua en casa, a quién llamar y dónde encontrar una guardia.</p></div><div class="home-budget-actions"><a href="/territorio/el-nino-inundaciones/">Abrir la guía vecinal →</a><a href="/territorio/el-nino-inundaciones/#mapa">Ver el mapa de mi barrio →</a></div></section>'
         '<div class="home-publications-heading"><span class="eyebrow">Publicaciones destacadas</span>'
         '<a href="/publicaciones/">Todas las publicaciones →</a></div>'
         '<div class="home-publications-track" id="home-publications-track" tabindex="0" aria-label="Publicaciones destacadas">'

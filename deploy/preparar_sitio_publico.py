@@ -651,7 +651,7 @@ def restructure_home(source: str) -> str:
     offer_section = (
         '<section class="section home-offer-section"><div class="wrap home-neighborhood-band"><div>'
         '<span class="eyebrow">El dato baja al territorio</span><h2>Buscá tu barrio</h2>'
-        '<p>Entrá directamente a su ficha para ver población, servicios, brechas y contexto comunal.</p></div>'
+        '<p>Entrá directamente a su ficha para ver población, servicios, brechas y contexto comunal.</p><a class="home-new-link" href="/territorio/el-nino-inundaciones/">Guía vecinal de inundaciones: mapa, guardias y teléfonos →</a></div>'
         '<form class="home-neighborhood-form" id="home-neighborhood-form">'
         '<label for="home-neighborhood">Elegí uno de los 48 barrios</label><div>'
         '<select id="home-neighborhood" required><option value="">Seleccionar barrio…</option>' + barrio_options + '</select>'

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generado_en": "2026-12-01T04:24:44.418052+00:00",
+  "generado_en": "2026-12-02T12:13:01.502867+00:00",
   "persona": "Claudia Negri",
   "anio": 2026,
   "auditoria_confirmada": true,
@@ -10,9 +10,9 @@
     "completo": true,
     "limite_solicitado": 10000,
     "fecha_mas_antigua_obtenida": "2024-03-25",
-    "fecha_mas_reciente_obtenida": "2026-11-30",
-    "ids_del_anio_en_ventana": 3790,
-    "ids_revisados_acumulados": 3790,
+    "fecha_mas_reciente_obtenida": "2026-12-01",
+    "ids_del_anio_en_ventana": 3800,
+    "ids_revisados_acumulados": 3800,
     "fichas_fallidas_en_corrida": []
   },
   "resumen": {
@@ -130,14 +130,14 @@
       "tipo_oficial": "RESOLUCION",
       "estado_actual": "ingresado",
       "etapa_ciclo": "en_comision",
-      "ubicacion": "MEP",
+      "ubicacion": "SP",
       "giros": [
         "(GIRO AUN NO ASIGNADO)"
       ],
       "ultimo_movimiento": {
-        "fecha": "2026-11-30",
-        "oficina": "MEP",
-        "descripcion": "SUMARIO CONFECCIONADO. ESPERANDO A SER ENVIADO A DGDP"
+        "fecha": "2026-12-01",
+        "oficina": "SP",
+        "descripcion": "ESPERANDO FIRMA DE ASIGNACION DE GIRO (ESPERANDO RECEPCION)"
       },
       "evidencia_sancion": false,
       "fuentes_sancion": [],
@@ -1003,7 +1003,6 @@
       "evidencia_sancion": false,
       "fuentes_sancion": [],
       "fuentes_captura": [
-        "radar_ingresos",
         "seguimiento_institucional"
       ],
       "ficha_oficial_completa": true,

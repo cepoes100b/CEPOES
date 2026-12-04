@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generado_en": "2026-12-04T10:41:15.223990+00:00",
+  "generado_en": "2026-12-04T21:52:12.709515+00:00",
   "persona": "Claudia Negri",
   "anio": 2026,
   "auditoria_confirmada": true,
@@ -9,10 +9,10 @@
     "anio": 2026,
     "completo": true,
     "limite_solicitado": 10000,
-    "fecha_mas_antigua_obtenida": "2024-03-27",
-    "fecha_mas_reciente_obtenida": "2026-12-03",
-    "ids_del_anio_en_ventana": 3838,
-    "ids_revisados_acumulados": 3838,
+    "fecha_mas_antigua_obtenida": "2024-04-04",
+    "fecha_mas_reciente_obtenida": "2026-12-04",
+    "ids_del_anio_en_ventana": 3848,
+    "ids_revisados_acumulados": 3848,
     "fichas_fallidas_en_corrida": []
   },
   "resumen": {
@@ -30,10 +30,10 @@
     "LEY": 68
   },
   "por_estado_actual": {
-    "en_comision": 128,
+    "en_comision": 124,
     "archivado": 95,
     "sancionado": 22,
-    "ingresado": 6,
+    "ingresado": 10,
     "con_dictamen": 3,
     "despacho": 3
   },
@@ -265,16 +265,16 @@
       ],
       "cantidad_autores": 15,
       "tipo_oficial": "RESOLUCION",
-      "estado_actual": "en_comision",
+      "estado_actual": "ingresado",
       "etapa_ciclo": "en_comision",
-      "ubicacion": "PROTECCIÓN Y USO DEL ESPACIO PÚBLICO",
+      "ubicacion": "MEP",
       "giros": [
         "PROTECCIÓN Y USO DEL ESPACIO PÚBLICO"
       ],
       "ultimo_movimiento": {
-        "fecha": "2026-11-27",
-        "oficina": "PROTECCIÓN Y USO DEL ESPACIO PÚBLICO",
-        "descripcion": "EN COMISION"
+        "fecha": "2026-12-04",
+        "oficina": "MEP",
+        "descripcion": "EN MEP PARA REALIZAR DISTINTAS TAREAS (ESPERANDO RECEPCION)"
       },
       "evidencia_sancion": false,
       "fuentes_sancion": [],
@@ -367,16 +367,16 @@
       ],
       "cantidad_autores": 19,
       "tipo_oficial": "DECLARACION",
-      "estado_actual": "en_comision",
+      "estado_actual": "ingresado",
       "etapa_ciclo": "en_comision",
-      "ubicacion": "CULTURA",
+      "ubicacion": "MEP",
       "giros": [
         "CULTURA"
       ],
       "ultimo_movimiento": {
-        "fecha": "2026-11-26",
-        "oficina": "CULTURA",
-        "descripcion": "EN COMISION"
+        "fecha": "2026-12-04",
+        "oficina": "MEP",
+        "descripcion": "EN MEP PARA REALIZAR DISTINTAS TAREAS (ESPERANDO RECEPCION)"
       },
       "evidencia_sancion": false,
       "fuentes_sancion": [],
@@ -994,7 +994,6 @@
       "evidencia_sancion": false,
       "fuentes_sancion": [],
       "fuentes_captura": [
-        "radar_ingresos",
         "seguimiento_institucional"
       ],
       "ficha_oficial_completa": true,
@@ -1480,16 +1479,16 @@
       ],
       "cantidad_autores": 10,
       "tipo_oficial": "RESOLUCION",
-      "estado_actual": "en_comision",
+      "estado_actual": "ingresado",
       "etapa_ciclo": "en_comision",
-      "ubicacion": "PROTECCIÓN Y USO DEL ESPACIO PÚBLICO",
+      "ubicacion": "MEP",
       "giros": [
         "PROTECCIÓN Y USO DEL ESPACIO PÚBLICO"
       ],
       "ultimo_movimiento": {
-        "fecha": "2026-09-18",
-        "oficina": "PROTECCIÓN Y USO DEL ESPACIO PÚBLICO",
-        "descripcion": "EN COMISION"
+        "fecha": "2026-12-04",
+        "oficina": "MEP",
+        "descripcion": "EN MEP PARA REALIZAR DISTINTAS TAREAS (ESPERANDO RECEPCION)"
       },
       "evidencia_sancion": false,
       "fuentes_sancion": [],
@@ -8861,16 +8860,16 @@
       ],
       "cantidad_autores": 9,
       "tipo_oficial": "DECLARACION",
-      "estado_actual": "en_comision",
+      "estado_actual": "ingresado",
       "etapa_ciclo": "en_comision",
-      "ubicacion": "CULTURA",
+      "ubicacion": "MEP",
       "giros": [
         "CULTURA"
       ],
       "ultimo_movimiento": {
-        "fecha": "2026-03-04",
-        "oficina": "CULTURA",
-        "descripcion": "EN COMISION"
+        "fecha": "2026-12-04",
+        "oficina": "MEP",
+        "descripcion": "EN MEP PARA REALIZAR DISTINTAS TAREAS (ESPERANDO RECEPCION)"
       },
       "evidencia_sancion": false,
       "fuentes_sancion": [],

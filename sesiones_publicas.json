@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado_en": "2026-12-02T08:59:06-03:00",
+  "actualizado_en": "2026-12-04T07:26:34-03:00",
   "fuente": {
     "organismo": "Legislatura de la Ciudad Autónoma de Buenos Aires",
     "sistema": "Sistema de Consultas Parlamentarias",
@@ -10,21 +10,21 @@
   },
   "periodo_consultado": {
     "desde": "01/01/2026",
-    "hasta": "02/12/2026"
+    "hasta": "04/12/2026"
   },
   "resumen": {
-    "sesiones": 11,
-    "sesiones_realizadas": 11,
-    "registros_presentismo": 663,
-    "asuntos_considerados": 1565,
+    "sesiones": 12,
+    "sesiones_realizadas": 12,
+    "registros_presentismo": 723,
+    "asuntos_considerados": 1566,
     "votaciones_asuntos": 121,
     "votos_nominales": 7287,
     "expedientes_votados_unicos": 113,
     "fallas": 0,
-    "items_recinto": 1565,
+    "items_recinto": 1566,
     "sanciones_expediente": 766,
     "sanciones_despacho": 755,
-    "cambios_giro": 44,
+    "cambios_giro": 45,
     "sanciones_por_alcance": {
       "definitiva": 745,
       "inicial": 21
@@ -81761,6 +81761,558 @@
         "sanciones_despacho": 184,
         "cambios_giro": 0
       }
+    },
+    {
+      "id_sesion": "1355",
+      "nro_orden_lp": "83",
+      "ano_parlamentario": "2026",
+      "fecha": "2026-12-03",
+      "tipo": {
+        "id": "1",
+        "abreviatura": "ORD",
+        "descripcion": "ORDINARIA"
+      },
+      "datos_recinto": {
+        "id_sesion_recinto": "",
+        "periodo": "",
+        "fecha": "",
+        "reunion": ""
+      },
+      "realizada": true,
+      "criterio_realizada": "presentismo_quorum",
+      "documentos": {
+        "acuerdo_labor": {
+          "id_documento": "229553",
+          "url": "https://parlamentaria.legislatura.gob.ar/pages/download.aspx?IdDoc=229553"
+        },
+        "informe_prelabor": {
+          "id_documento": "229494",
+          "url": "https://parlamentaria.legislatura.gob.ar/pages/download.aspx?IdDoc=229494"
+        },
+        "version_taquigrafica": null,
+        "asuntos_considerados": null
+      },
+      "urls": {
+        "votaciones": "https://parlamentaria.legislatura.gob.ar/pages/sesion_votaciones.aspx?IdSesion=1355",
+        "info_sesion": "https://parlamentaria.legislatura.gob.ar/InfoSesion/1355",
+        "reporte_presentismo": "https://parlamentaria.legislatura.gob.ar/ReportesPDFGen/VisualizadorReportes.aspx?iTipoReporte=100&IdSesion=1355"
+      },
+      "presentismo": {
+        "total": 60,
+        "presentes": 60,
+        "ausentes": 0,
+        "porcentaje_asistencia": 100.0,
+        "presidente": "Clara Muzzio Matías López Juan Pablo Modarelli",
+        "secretarios": "Pablo Schillagi Christian Gribaudo Augusto Misch",
+        "registros": [
+          {
+            "id_legislador": "30922",
+            "nombre": "EDGARDO NESTOR",
+            "apellido": "ALIFRACO",
+            "bloque": "Confianza y Desarrollo",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30946",
+            "nombre": "Laura",
+            "apellido": "Alonso",
+            "bloque": "Vamos por más",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30680",
+            "nombre": "JUAN PABLO",
+            "apellido": "ARENAZA",
+            "bloque": "La Libertad avanza",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30841",
+            "nombre": "MATÍAS",
+            "apellido": "BARROETAVEÑA",
+            "bloque": "Fuerza por Buenos Aires",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30949",
+            "nombre": "Vanina",
+            "apellido": "Biasi",
+            "bloque": "Frente de Izquierda de los Trabajadores / PO",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30844",
+            "nombre": "MARÍA",
+            "apellido": "BIELLI",
+            "bloque": "Fuerza por Buenos Aires",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30943",
+            "nombre": "Francisco",
+            "apellido": "Caporiccio",
+            "bloque": "Fuerza por Buenos Aires",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30847",
+            "nombre": "EUGENIO",
+            "apellido": "CASIELLES",
+            "bloque": "Transformación",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30912",
+            "nombre": "ALDANA BELÉN",
+            "apellido": "CRUCITTA",
+            "bloque": "Ciudadanos Unidos / UCR",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30848",
+            "nombre": "JUAN FACUNDO",
+            "apellido": "DEL GAISO",
+            "bloque": "Vamos por más",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30913",
+            "nombre": "PABLO ALEJANDRO",
+            "apellido": "DONATI",
+            "bloque": "Vamos por más",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30951",
+            "nombre": "Marcelo Gregorio",
+            "apellido": "Ernst",
+            "bloque": "La Libertad avanza",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30935",
+            "nombre": "Juan Ignacio",
+            "apellido": "Fernández",
+            "bloque": "La Libertad avanza",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30880",
+            "nombre": "EMMANUEL",
+            "apellido": "FERRARIO",
+            "bloque": "Confianza y Desarrollo",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30561",
+            "nombre": "CLAUDIO AMÉRICO",
+            "apellido": "FERREÑO",
+            "bloque": "Fuerza por Buenos Aires",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30947",
+            "nombre": "Rocío",
+            "apellido": "Figueroa",
+            "bloque": "Vamos por más",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30899",
+            "nombre": "REBECA",
+            "apellido": "FLEITAS",
+            "bloque": "La Libertad avanza",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30933",
+            "nombre": "Andrea",
+            "apellido": "Freguia",
+            "bloque": "La Libertad avanza",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30916",
+            "nombre": "VICTORIA",
+            "apellido": "FREIRE",
+            "bloque": "Fuerza por Buenos Aires",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30906",
+            "nombre": "PATRICIA INÉS",
+            "apellido": "GLIZE",
+            "bloque": "Vamos por más",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30939",
+            "nombre": "Andrea Mariana",
+            "apellido": "González",
+            "bloque": "Fuerza por Buenos Aires",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30915",
+            "nombre": "ALEJANDRO OMAR",
+            "apellido": "GRILLO",
+            "bloque": "Fuerza por Buenos Aires",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30896",
+            "nombre": "BERENICE",
+            "apellido": "IAÑEZ",
+            "bloque": "Fuerza por Buenos Aires",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30910",
+            "nombre": "SILVIA",
+            "apellido": "IMAS",
+            "bloque": "La Libertad avanza",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30886",
+            "nombre": "MARINA",
+            "apellido": "KIENAST",
+            "bloque": "La Libertad avanza",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30918",
+            "nombre": "ANDRÉS",
+            "apellido": "LA BLUNDA",
+            "bloque": "Fuerza por Buenos Aires",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30914",
+            "nombre": "MATÍAS",
+            "apellido": "LAMMENS",
+            "bloque": "Fuerza por Buenos Aires",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30853",
+            "nombre": "MATÍAS DAMIÁN",
+            "apellido": "LÓPEZ",
+            "bloque": "Vamos por más",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30944",
+            "nombre": "Silvia",
+            "apellido": "Lospennato",
+            "bloque": "Vamos por más",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30911",
+            "nombre": "FRANCISCO",
+            "apellido": "LOUPIAS",
+            "bloque": "Ciudadanos Unidos / UCR",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30878",
+            "nombre": "AMANDA",
+            "apellido": "MARTÍN",
+            "bloque": "Frente de Izquierda de los Trabajadores / PO",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30938",
+            "nombre": "Federico",
+            "apellido": "Mochi",
+            "bloque": "Fuerza por Buenos Aires",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30892",
+            "nombre": "JUAN PABLO",
+            "apellido": "MODARELLI",
+            "bloque": "Fuerza por Buenos Aires",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30908",
+            "nombre": "MARÍA FERNANDA",
+            "apellido": "MOLLARD",
+            "bloque": "Ciudadanos Unidos / UCR",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30898",
+            "nombre": "LUCÍA",
+            "apellido": "MONTENEGRO",
+            "bloque": "La Libertad avanza",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30907",
+            "nombre": "SEBASTIÁN",
+            "apellido": "NAGATA",
+            "bloque": "Confianza y Desarrollo",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30936",
+            "nombre": "Claudia",
+            "apellido": "Negri",
+            "bloque": "Fuerza por Buenos Aires",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30716",
+            "nombre": "CLAUDIA",
+            "apellido": "NEIRA",
+            "bloque": "Fuerza por Buenos Aires",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30887",
+            "nombre": "DARÍO HUGO",
+            "apellido": "NIETO",
+            "bloque": "Vamos por más",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30742",
+            "nombre": "MARÍA GRACIELA",
+            "apellido": "OCAÑA",
+            "bloque": "Confianza y Desarrollo",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30932",
+            "nombre": "Nicolás",
+            "apellido": "Pakgojz",
+            "bloque": "La Libertad avanza",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30909",
+            "nombre": "IGNACIO JOSÉ",
+            "apellido": "PARERA",
+            "bloque": "Vamos por más",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30931",
+            "nombre": "Solana",
+            "apellido": "Pelayo",
+            "bloque": "La Libertad avanza",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30917",
+            "nombre": "GRACIANA",
+            "apellido": "PEÑAFORT",
+            "bloque": "Fuerza por Buenos Aires",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30921",
+            "nombre": "MARÍA DEL PILAR",
+            "apellido": "RAMÍREZ",
+            "bloque": "La Libertad avanza",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30923",
+            "nombre": "SANDRA MÓNICA",
+            "apellido": "REY",
+            "bloque": "La Libertad avanza",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30950",
+            "nombre": "Horacio",
+            "apellido": "Rodríguez Larreta",
+            "bloque": "Confianza y Desarrollo",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30942",
+            "nombre": "Bárbara",
+            "apellido": "Rossen",
+            "bloque": "Fuerza por Buenos Aires",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30900",
+            "nombre": "LEONARDO",
+            "apellido": "SAIFERT",
+            "bloque": "La Libertad avanza",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30941",
+            "nombre": "Alejandro",
+            "apellido": "Salvatierra",
+            "bloque": "Fuerza por Buenos Aires",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30823",
+            "nombre": "LEANDRO",
+            "apellido": "SANTORO",
+            "bloque": "Fuerza por Buenos Aires",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30905",
+            "nombre": "SERGIO HERNÁN",
+            "apellido": "SICILIANO",
+            "bloque": "Vamos por más",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30814",
+            "nombre": "GUILLERMO",
+            "apellido": "SUÁREZ",
+            "bloque": "Ciudadanos Unidos / UCR",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30948",
+            "nombre": "Guadalupe",
+            "apellido": "Tagliaferri",
+            "bloque": "Confianza y Desarrollo",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30858",
+            "nombre": "MANUELA",
+            "apellido": "THOURTE",
+            "bloque": "Ciudadanos Unidos / UCR",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30799",
+            "nombre": "MARÍA MAGDALENA",
+            "apellido": "TIESSO",
+            "bloque": "Fuerza por Buenos Aires",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30934",
+            "nombre": "Diego",
+            "apellido": "Vartabedian",
+            "bloque": "La Libertad avanza",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30919",
+            "nombre": "DELFINA",
+            "apellido": "VELÁZQUEZ",
+            "bloque": "Fuerza por Buenos Aires",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30859",
+            "nombre": "GIMENA",
+            "apellido": "VILLAFRUELA",
+            "bloque": "Vamos por más",
+            "id_estado": "1",
+            "estado": "Presente"
+          },
+          {
+            "id_legislador": "30952",
+            "nombre": "Waldo",
+            "apellido": "Wolff",
+            "bloque": "Vamos por más",
+            "id_estado": "1",
+            "estado": "Presente"
+          }
+        ]
+      },
+      "asuntos_considerados": [
+        {
+          "id_expediente": "134832",
+          "numero_expediente": "56-D-2025",
+          "procesado": true,
+          "tipo": "CAMBIO DE GIRO",
+          "descripcion": "Pase a: PLANEAMIENTO URBANO"
+        }
+      ],
+      "sanciones": [],
+      "votaciones_nominales": [],
+      "sanciones_despacho": [],
+      "cambios_giro": [
+        {
+          "id_expediente": "134832",
+          "numero_expediente": "56-D-2025",
+          "tipo": "CAMBIO DE GIRO",
+          "descripcion": "Pase a: PLANEAMIENTO URBANO"
+        }
+      ],
+      "resumen_items_recinto": {
+        "total": 1,
+        "sanciones_expediente": 0,
+        "sanciones_despacho": 0,
+        "cambios_giro": 1
+      }
     }
   ],
   "normalizacion_recinto": {
@@ -81775,7 +82327,7 @@
     ],
     "fuente_tipo_item": "GetAsuntoConsideradoItemByIdSesion",
     "tipos_oficiales_observados": {
-      "cambio de giro": 44,
+      "cambio de giro": 45,
       "sancion de un despacho": 755,
       "sancion de un expediente": 766
     },

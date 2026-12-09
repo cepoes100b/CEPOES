@@ -14,7 +14,11 @@ class HomeEditorialTests(unittest.TestCase):
         def changed(name):
             data=load_json(name)
             if name=='deploy/reports-registry.json':
-                data['reports'].append(dict(data['reports'][0],period='2026-12-01',title='Nueva edición'))
+                previous = max((r for r in data['reports'] if 'informe-coyuntura-' in r['url']),
+                               key=lambda r: r['period'])
+                from datetime import date, timedelta
+                next_period = (date.fromisoformat(previous['period']) + timedelta(days=1)).isoformat()
+                data['reports'].append(dict(previous,period=next_period,title='Nueva edición'))
             return data
         with patch('deploy.preparar_sitio_publico.load_json',side_effect=changed):
             self.assertEqual(latest_home_publications()[2]['title'],'Nueva edición')

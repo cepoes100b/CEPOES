@@ -1,6 +1,8 @@
 """Regresión del recurso publicado; no modifica ni descarga datos."""
 import re
 import hashlib
+import copy
+import json
 import shutil
 import tempfile
 import unittest
@@ -13,6 +15,52 @@ OVERLAY = ROOT / 'deploy/site-overlay'
 
 
 class MentalHealthPresentationTests(unittest.TestCase):
+    def check_deployment_data(self, data):
+        # Ejecuta el bloque real que rechazó el JSON del productor en producción.
+        validator = (ROOT / 'validar_sitio_despliegue.py').read_text()
+        start = validator.index('sm_data=json.loads(')
+        end = validator.index("presupuesto=(root/", start)
+        with tempfile.TemporaryDirectory() as tmp:
+            site = Path(tmp)
+            output = site / 'assets/data/salud-mental.json'
+            output.parent.mkdir(parents=True)
+            output.write_text(json.dumps(data))
+            exec(validator[start:end], {'root': site, 'json': json})
+
+    def test_deployment_accepts_all_valid_deis_states(self):
+        data = json.loads((OVERLAY / 'assets/data/salud-mental.json').read_text())
+        for state in ('ACTUALIZADO', 'ULTIMO_DATO_VALIDADO',
+                      'REVALIDADO_FUENTE_OFICIAL_ALTERNATIVA'):
+            with self.subTest(state=state):
+                data['contraste_deis']['estado'] = state
+                self.check_deployment_data(data)
+
+    def test_deployment_rejects_unknown_or_missing_deis_state(self):
+        data = json.loads((OVERLAY / 'assets/data/salud-mental.json').read_text())
+        for contrast in ({}, {'estado': None}, {'estado': 'ERROR'},
+                         {'estado': 'REVALIDADO'}):
+            with self.subTest(contrast=contrast), self.assertRaises(AssertionError):
+                data['contraste_deis'] = contrast
+                self.check_deployment_data(data)
+
+    def test_deployment_preserves_data_checks_for_revalidated_series(self):
+        original = json.loads((OVERLAY / 'assets/data/salud-mental.json').read_text())
+        original['contraste_deis']['estado'] = 'REVALIDADO_FUENTE_OFICIAL_ALTERNATIVA'
+        for defect in ('status', 'total', 'jurisdicciones', 'cesac', 'efectores'):
+            data = copy.deepcopy(original)
+            if defect == 'status':
+                data['status'] = 'ERROR'
+            elif defect == 'total':
+                data['headline']['argentina']['suicidios_snic'] = 0
+            elif defect == 'jurisdicciones':
+                data['jurisdicciones_2025'][0]['suicidios_2025'] += 1
+            elif defect == 'cesac':
+                data['red_atencion_caba']['cesac_con_salud_mental'] = []
+            else:
+                data['red_atencion_caba']['efectores_especializados'] = []
+            with self.subTest(defect=defect), self.assertRaises(AssertionError):
+                self.check_deployment_data(data)
+
     def test_version_survives_normalizer_and_matches_deployment_validator(self):
         for relative in ['observatorio/salud-mental/index.html',
                          'publicaciones/notas/prevenir-es-garantizar-ayuda-a-tiempo/index.html']:

@@ -393,7 +393,9 @@ assert len(sm_data.get('jurisdicciones_2025') or [])==24
 assert sum(int(x['suicidios_2025']) for x in sm_data['jurisdicciones_2025'])==5209
 assert len(sm_data.get('red_atencion_caba',{}).get('cesac_con_salud_mental') or [])>=43
 assert len(sm_data.get('red_atencion_caba',{}).get('efectores_especializados') or [])==5
-assert sm_data.get('contraste_deis',{}).get('estado') in {'ACTUALIZADO','ULTIMO_DATO_VALIDADO'}
+assert sm_data.get('contraste_deis',{}).get('estado') in {
+    'ACTUALIZADO', 'ULTIMO_DATO_VALIDADO', 'REVALIDADO_FUENTE_OFICIAL_ALTERNATIVA'
+}, 'Estado de contraste DEIS no reconocido'
 presupuesto=(root/'presupuesto'/'index.html').read_text(encoding='utf-8',errors='replace')
 assert 'Cargando último trimestre oficial' not in presupuesto and 'cargando…' not in presupuesto and '<b>—</b>' not in presupuesto, 'Fallback vacío en Presupuesto'
 for modulo in ['ejecucion', 'territorio', 'diagnostico']:

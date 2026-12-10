@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "descargado": "2026-12-09T03:57:04.166172+00:00",
+  "descargado": "2026-12-10T07:55:20.629043+00:00",
   "ejercicio": 2026,
   "trimestre": 3,
   "fuente": "BA Data · Ministerio de Hacienda y Finanzas GCBA",
   "dataset_ejecutado": {
     "url": "https://data.buenosaires.gob.ar/dataset/presupuesto-ejecutado",
-    "updated": "2026-12-04T18:31:26.355378",
+    "updated": "2026-12-09T13:47:31.424685",
     "resource": {
       "id": "c36f2e08-e8a8-4b4f-aed8-91646e2b791b",
       "name": "Presupuesto Ejecutado 2026 Tercer Trimestre (CSV)",
       "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-economia-y-finanzas/presupuesto-ejecutado-2026/presupuesto-ejecutado-2026-3.csv",
-      "last_modified": "2026-11-26T19:23:23.330869",
+      "last_modified": "2026-12-09T13:47:31.459617",
       "format": "CSV"
     },
     "bytes": 25276644
   },
   "dataset_sancionado": {
     "url": "https://data.buenosaires.gob.ar/dataset/presupuesto-sancionado",
-    "updated": "2026-12-04T18:39:37.558580",
+    "updated": "2026-12-09T18:35:50.350581",
     "resource": {
       "id": "9d5e02c0-09dc-41be-b9ad-01c6eb017737",
       "name": "2026 Presupuesto Sancionado (CSV)",

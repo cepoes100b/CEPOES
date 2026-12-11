@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generado_en": "2026-12-10T04:44:52.063780+00:00",
+  "generado_en": "2026-12-11T07:05:14.451614+00:00",
   "persona": "Claudia Negri",
   "anio": 2026,
   "auditoria_confirmada": true,
@@ -9,10 +9,10 @@
     "anio": 2026,
     "completo": true,
     "limite_solicitado": 10000,
-    "fecha_mas_antigua_obtenida": "2024-04-04",
-    "fecha_mas_reciente_obtenida": "2026-12-09",
-    "ids_del_anio_en_ventana": 3858,
-    "ids_revisados_acumulados": 3858,
+    "fecha_mas_antigua_obtenida": "2024-04-05",
+    "fecha_mas_reciente_obtenida": "2026-12-10",
+    "ids_del_anio_en_ventana": 3867,
+    "ids_revisados_acumulados": 3867,
     "fichas_fallidas_en_corrida": []
   },
   "resumen": {
@@ -30,10 +30,10 @@
     "LEY": 68
   },
   "por_estado_actual": {
-    "en_comision": 124,
+    "en_comision": 123,
     "archivado": 95,
     "sancionado": 23,
-    "ingresado": 11,
+    "ingresado": 12,
     "con_dictamen": 3,
     "despacho": 2
   },
@@ -924,7 +924,6 @@
       "evidencia_sancion": false,
       "fuentes_sancion": [],
       "fuentes_captura": [
-        "radar_ingresos",
         "seguimiento_institucional"
       ],
       "ficha_oficial_completa": true,
@@ -965,7 +964,6 @@
         "actividad_recinto"
       ],
       "fuentes_captura": [
-        "radar_ingresos",
         "seguimiento_institucional",
         "recinto"
       ],
@@ -8547,16 +8545,16 @@
       ],
       "cantidad_autores": 8,
       "tipo_oficial": "DECLARACION",
-      "estado_actual": "en_comision",
+      "estado_actual": "ingresado",
       "etapa_ciclo": "en_comision",
-      "ubicacion": "MUJERES, GÉNEROS Y DIVERSIDADES",
+      "ubicacion": "MEP",
       "giros": [
         "MUJERES, GÉNEROS Y DIVERSIDADES"
       ],
       "ultimo_movimiento": {
-        "fecha": "2026-03-10",
-        "oficina": "MUJERES, GÉNEROS Y DIVERSIDADES",
-        "descripcion": "EN COMISION"
+        "fecha": "2026-12-10",
+        "oficina": "MEP",
+        "descripcion": "EN MEP PARA REALIZAR DISTINTAS TAREAS (ESPERANDO RECEPCION)"
       },
       "evidencia_sancion": false,
       "fuentes_sancion": [],

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generado_en": "2026-12-11T07:05:14.451614+00:00",
+  "generado_en": "2026-12-12T07:00:03.567838+00:00",
   "persona": "Claudia Negri",
   "anio": 2026,
   "auditoria_confirmada": true,
@@ -10,9 +10,9 @@
     "completo": true,
     "limite_solicitado": 10000,
     "fecha_mas_antigua_obtenida": "2024-04-05",
-    "fecha_mas_reciente_obtenida": "2026-12-10",
-    "ids_del_anio_en_ventana": 3867,
-    "ids_revisados_acumulados": 3867,
+    "fecha_mas_reciente_obtenida": "2026-12-11",
+    "ids_del_anio_en_ventana": 3868,
+    "ids_revisados_acumulados": 3868,
     "fichas_fallidas_en_corrida": []
   },
   "resumen": {
@@ -21,7 +21,7 @@
     "autoría_principal": 49,
     "coautoría": 209,
     "fichas_oficiales_completas": 258,
-    "con_evidencia_sancion": 108,
+    "con_evidencia_sancion": 113,
     "problemas": 0
   },
   "por_tipo": {
@@ -30,17 +30,17 @@
     "LEY": 68
   },
   "por_estado_actual": {
-    "en_comision": 123,
+    "en_comision": 124,
     "archivado": 95,
-    "sancionado": 23,
-    "ingresado": 12,
+    "sancionado": 28,
+    "ingresado": 6,
     "con_dictamen": 3,
     "despacho": 2
   },
   "por_etapa_ciclo": {
-    "en_comision": 135,
+    "en_comision": 130,
     "archivado": 95,
-    "sancionado": 23,
+    "sancionado": 28,
     "con_dictamen": 5
   },
   "control_832_2026": {
@@ -128,16 +128,16 @@
       ],
       "cantidad_autores": 11,
       "tipo_oficial": "DECLARACION",
-      "estado_actual": "ingresado",
+      "estado_actual": "en_comision",
       "etapa_ciclo": "en_comision",
-      "ubicacion": "SP",
+      "ubicacion": "ASUNTOS CONSTITUCIONALES",
       "giros": [
-        "(GIRO AUN NO ASIGNADO)"
+        "ASUNTOS CONSTITUCIONALES"
       ],
       "ultimo_movimiento": {
-        "fecha": "2026-12-09",
-        "oficina": "SP",
-        "descripcion": "ESPERANDO FIRMA DE ASIGNACION DE GIRO (ESPERANDO RECEPCION)"
+        "fecha": "2026-12-11",
+        "oficina": "ASUNTOS CONSTITUCIONALES",
+        "descripcion": "EN COMISION (ESPERANDO RECEPCION)"
       },
       "evidencia_sancion": false,
       "fuentes_sancion": [],
@@ -212,22 +212,29 @@
       ],
       "cantidad_autores": 11,
       "tipo_oficial": "RESOLUCION",
-      "estado_actual": "ingresado",
-      "etapa_ciclo": "en_comision",
+      "estado_actual": "sancionado",
+      "etapa_ciclo": "sancionado",
       "ubicacion": "MEP",
       "giros": [
         "SEGURIDAD"
       ],
       "ultimo_movimiento": {
-        "fecha": "2026-12-03",
+        "fecha": "2026-12-11",
         "oficina": "MEP",
-        "descripcion": "EN MEP PARA REALIZAR DISTINTAS TAREAS (ESPERANDO RECEPCION)"
+        "descripcion": "SANCIONADO. EN MEP ESPERANDO COMUNICACION CON EL PE U OTRAS ENTIDADES"
       },
-      "evidencia_sancion": false,
-      "fuentes_sancion": [],
+      "evidencia_sancion": true,
+      "fuentes_sancion": [
+        "estado_actual",
+        "etapa_ciclo",
+        "ficha_oficial.hitos.tuvo_sancion",
+        "ficha_oficial.sanciones",
+        "actividad_recinto"
+      ],
       "fuentes_captura": [
         "radar_ingresos",
-        "seguimiento_institucional"
+        "seguimiento_institucional",
+        "recinto"
       ],
       "ficha_oficial_completa": true,
       "url_expediente": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=143351",
@@ -310,22 +317,29 @@
       ],
       "cantidad_autores": 15,
       "tipo_oficial": "RESOLUCION",
-      "estado_actual": "ingresado",
-      "etapa_ciclo": "en_comision",
+      "estado_actual": "sancionado",
+      "etapa_ciclo": "sancionado",
       "ubicacion": "MEP",
       "giros": [
         "PROTECCIÓN Y USO DEL ESPACIO PÚBLICO"
       ],
       "ultimo_movimiento": {
-        "fecha": "2026-12-04",
+        "fecha": "2026-12-11",
         "oficina": "MEP",
-        "descripcion": "EN MEP PARA REALIZAR DISTINTAS TAREAS (ESPERANDO RECEPCION)"
+        "descripcion": "SANCIONADO. EN MEP ESPERANDO COMUNICACION CON EL PE U OTRAS ENTIDADES"
       },
-      "evidencia_sancion": false,
-      "fuentes_sancion": [],
+      "evidencia_sancion": true,
+      "fuentes_sancion": [
+        "estado_actual",
+        "etapa_ciclo",
+        "ficha_oficial.hitos.tuvo_sancion",
+        "ficha_oficial.sanciones",
+        "actividad_recinto"
+      ],
       "fuentes_captura": [
         "radar_ingresos",
-        "seguimiento_institucional"
+        "seguimiento_institucional",
+        "recinto"
       ],
       "ficha_oficial_completa": true,
       "url_expediente": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=143299",
@@ -412,22 +426,29 @@
       ],
       "cantidad_autores": 19,
       "tipo_oficial": "DECLARACION",
-      "estado_actual": "ingresado",
-      "etapa_ciclo": "en_comision",
+      "estado_actual": "sancionado",
+      "etapa_ciclo": "sancionado",
       "ubicacion": "MEP",
       "giros": [
         "CULTURA"
       ],
       "ultimo_movimiento": {
-        "fecha": "2026-12-04",
+        "fecha": "2026-12-11",
         "oficina": "MEP",
-        "descripcion": "EN MEP PARA REALIZAR DISTINTAS TAREAS (ESPERANDO RECEPCION)"
+        "descripcion": "SANCIONADO. EN MEP ESPERANDO COMUNICACION CON EL PE U OTRAS ENTIDADES"
       },
-      "evidencia_sancion": false,
-      "fuentes_sancion": [],
+      "evidencia_sancion": true,
+      "fuentes_sancion": [
+        "estado_actual",
+        "etapa_ciclo",
+        "ficha_oficial.hitos.tuvo_sancion",
+        "ficha_oficial.sanciones",
+        "actividad_recinto"
+      ],
       "fuentes_captura": [
         "radar_ingresos",
-        "seguimiento_institucional"
+        "seguimiento_institucional",
+        "recinto"
       ],
       "ficha_oficial_completa": true,
       "url_expediente": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=143255",
@@ -566,9 +587,9 @@
         "SALUD"
       ],
       "ultimo_movimiento": {
-        "fecha": "2026-12-03",
+        "fecha": "2026-12-11",
         "oficina": "MEP",
-        "descripcion": "EN MEP PARA REALIZAR DISTINTAS TAREAS (ESPERANDO RECEPCION)"
+        "descripcion": "EN MEP PARA REALIZAR DISTINTAS TAREAS"
       },
       "evidencia_sancion": false,
       "fuentes_sancion": [],
@@ -1521,21 +1542,28 @@
       ],
       "cantidad_autores": 10,
       "tipo_oficial": "RESOLUCION",
-      "estado_actual": "ingresado",
-      "etapa_ciclo": "en_comision",
+      "estado_actual": "sancionado",
+      "etapa_ciclo": "sancionado",
       "ubicacion": "MEP",
       "giros": [
         "PROTECCIÓN Y USO DEL ESPACIO PÚBLICO"
       ],
       "ultimo_movimiento": {
-        "fecha": "2026-12-04",
+        "fecha": "2026-12-11",
         "oficina": "MEP",
-        "descripcion": "EN MEP PARA REALIZAR DISTINTAS TAREAS (ESPERANDO RECEPCION)"
+        "descripcion": "SANCIONADO. EN MEP ESPERANDO COMUNICACION CON EL PE U OTRAS ENTIDADES"
       },
-      "evidencia_sancion": false,
-      "fuentes_sancion": [],
+      "evidencia_sancion": true,
+      "fuentes_sancion": [
+        "estado_actual",
+        "etapa_ciclo",
+        "ficha_oficial.hitos.tuvo_sancion",
+        "ficha_oficial.sanciones",
+        "actividad_recinto"
+      ],
       "fuentes_captura": [
-        "seguimiento_institucional"
+        "seguimiento_institucional",
+        "recinto"
       ],
       "ficha_oficial_completa": true,
       "url_expediente": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=142472",
@@ -8908,21 +8936,28 @@
       ],
       "cantidad_autores": 9,
       "tipo_oficial": "DECLARACION",
-      "estado_actual": "ingresado",
-      "etapa_ciclo": "en_comision",
+      "estado_actual": "sancionado",
+      "etapa_ciclo": "sancionado",
       "ubicacion": "MEP",
       "giros": [
         "CULTURA"
       ],
       "ultimo_movimiento": {
-        "fecha": "2026-12-04",
+        "fecha": "2026-12-11",
         "oficina": "MEP",
-        "descripcion": "EN MEP PARA REALIZAR DISTINTAS TAREAS (ESPERANDO RECEPCION)"
+        "descripcion": "SANCIONADO. EN MEP ESPERANDO COMUNICACION CON EL PE U OTRAS ENTIDADES"
       },
-      "evidencia_sancion": false,
-      "fuentes_sancion": [],
+      "evidencia_sancion": true,
+      "fuentes_sancion": [
+        "estado_actual",
+        "etapa_ciclo",
+        "ficha_oficial.hitos.tuvo_sancion",
+        "ficha_oficial.sanciones",
+        "actividad_recinto"
+      ],
       "fuentes_captura": [
-        "seguimiento_institucional"
+        "seguimiento_institucional",
+        "recinto"
       ],
       "ficha_oficial_completa": true,
       "url_expediente": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=139658",

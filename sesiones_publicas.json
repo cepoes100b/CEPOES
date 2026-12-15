@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado_en": "2026-12-12T03:45:12-03:00",
+  "actualizado_en": "2026-12-15T07:59:29-03:00",
   "fuente": {
     "organismo": "Legislatura de la Ciudad Autónoma de Buenos Aires",
     "sistema": "Sistema de Consultas Parlamentarias",
@@ -10,23 +10,23 @@
   },
   "periodo_consultado": {
     "desde": "01/01/2026",
-    "hasta": "12/12/2026"
+    "hasta": "15/12/2026"
   },
   "resumen": {
-    "sesiones": 14,
-    "sesiones_realizadas": 14,
-    "registros_presentismo": 843,
-    "asuntos_considerados": 1826,
+    "sesiones": 13,
+    "sesiones_realizadas": 13,
+    "registros_presentismo": 783,
+    "asuntos_considerados": 1941,
     "votaciones_asuntos": 152,
     "votos_nominales": 9147,
     "expedientes_votados_unicos": 142,
     "fallas": 0,
-    "items_recinto": 1826,
-    "sanciones_expediente": 860,
-    "sanciones_despacho": 921,
+    "items_recinto": 1941,
+    "sanciones_expediente": 941,
+    "sanciones_despacho": 955,
     "cambios_giro": 45,
     "sanciones_por_alcance": {
-      "definitiva": 836,
+      "definitiva": 917,
       "inicial": 24
     }
   },
@@ -71853,7 +71853,7 @@
     },
     {
       "id_sesion": "1267",
-      "nro_orden_lp": "73",
+      "nro_orden_lp": "11",
       "ano_parlamentario": "2026",
       "fecha": "2026-11-05",
       "tipo": {
@@ -81764,7 +81764,7 @@
     },
     {
       "id_sesion": "1355",
-      "nro_orden_lp": "83",
+      "nro_orden_lp": "12",
       "ano_parlamentario": "2026",
       "fecha": "2026-12-03",
       "tipo": {
@@ -82334,8 +82334,8 @@
           "descripcion": "Declaración nro. 877-2026 / Expediente 3551-D-2026"
         },
         {
-          "id_expediente": "140303",
-          "numero_expediente": "947-O-2026",
+          "id_expediente": "",
+          "numero_expediente": "",
           "procesado": true,
           "tipo": "SANCION DE UN EXPEDIENTE",
           "descripcion": "Declaración nro. 883-2026 / Expediente 947-O-2026"
@@ -82362,8 +82362,8 @@
           "descripcion": "Resolución nro. 697-2026 / Expediente 3683-D-2026"
         },
         {
-          "id_expediente": "140279",
-          "numero_expediente": "928-D-2026",
+          "id_expediente": "",
+          "numero_expediente": "",
           "procesado": true,
           "tipo": "SANCION DE UN EXPEDIENTE",
           "descripcion": "Resolución nro. 698-2026 / Expediente 928-D-2026"
@@ -82950,6 +82950,307 @@
           "descripcion": "Resolución nro. 742-2026 / Expediente 3716-D-2026"
         },
         {
+          "id_expediente": "143231",
+          "numero_expediente": "3597-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 889-2026 / Expediente 3597-D-2026"
+        },
+        {
+          "id_expediente": "143159",
+          "numero_expediente": "3527-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 718-2026 / Expediente 3527-D-2026"
+        },
+        {
+          "id_expediente": "143169",
+          "numero_expediente": "3537-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 719-2026 / Expediente 3537-D-2026"
+        },
+        {
+          "id_expediente": "143292",
+          "numero_expediente": "3655-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 906-2026 / Expediente 3655-D-2026"
+        },
+        {
+          "id_expediente": "143105",
+          "numero_expediente": "3475-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 720-2026 / Expediente 3475-D-2026"
+        },
+        {
+          "id_expediente": "141290",
+          "numero_expediente": "1812-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 721-2026 / Expediente 1812-D-2026"
+        },
+        {
+          "id_expediente": "143240",
+          "numero_expediente": "3606-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 723-2026 / Expediente 3606-D-2026"
+        },
+        {
+          "id_expediente": "143280",
+          "numero_expediente": "3643-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 724-2026 / Expediente 3643-D-2026"
+        },
+        {
+          "id_expediente": "142503",
+          "numero_expediente": "2903-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 910-2026 / Expediente 2903-D-2026"
+        },
+        {
+          "id_expediente": "142621",
+          "numero_expediente": "3011-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 911-2026 / Expediente 3011-D-2026"
+        },
+        {
+          "id_expediente": "143021",
+          "numero_expediente": "3396-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 725-2026 / Expediente 3396-D-2026"
+        },
+        {
+          "id_expediente": "143335",
+          "numero_expediente": "3695-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 912-2026 / Expediente 3695-D-2026"
+        },
+        {
+          "id_expediente": "143154",
+          "numero_expediente": "3522-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 913-2026 / Expediente 3522-D-2026"
+        },
+        {
+          "id_expediente": "143155",
+          "numero_expediente": "3523-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 914-2026 / Expediente 3523-D-2026"
+        },
+        {
+          "id_expediente": "143180",
+          "numero_expediente": "3548-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 915-2026 / Expediente 3548-D-2026"
+        },
+        {
+          "id_expediente": "143181",
+          "numero_expediente": "3549-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 916-2026 / Expediente 3549-D-2026"
+        },
+        {
+          "id_expediente": "143281",
+          "numero_expediente": "3645-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 917-2026 / Expediente 3645-D-2026"
+        },
+        {
+          "id_expediente": "143318",
+          "numero_expediente": "3679-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 918-2026 / Expediente 3679-D-2026"
+        },
+        {
+          "id_expediente": "143336",
+          "numero_expediente": "3696-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 919-2026 / Expediente 3696-D-2026"
+        },
+        {
+          "id_expediente": "143342",
+          "numero_expediente": "3702-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 728-2026 / Expediente 3702-D-2026"
+        },
+        {
+          "id_expediente": "142746",
+          "numero_expediente": "3130-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 729-2026 / Expediente 3130-D-2026"
+        },
+        {
+          "id_expediente": "143338",
+          "numero_expediente": "3698-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 730-2026 / Expediente 3698-D-2026"
+        },
+        {
+          "id_expediente": "143248",
+          "numero_expediente": "3613-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 920-2026 / Expediente 3613-D-2026"
+        },
+        {
+          "id_expediente": "141906",
+          "numero_expediente": "2353-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 731-2026 / Expediente 2353-D-2026"
+        },
+        {
+          "id_expediente": "142941",
+          "numero_expediente": "3319-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 922-2026 / Expediente 3319-D-2026"
+        },
+        {
+          "id_expediente": "143331",
+          "numero_expediente": "3691-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 734-2026 / Expediente 3691-D-2026"
+        },
+        {
+          "id_expediente": "143332",
+          "numero_expediente": "3692-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 735-2026 / Expediente 3692-D-2026"
+        },
+        {
+          "id_expediente": "143339",
+          "numero_expediente": "3699-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 923-2026 / Expediente 3699-D-2026"
+        },
+        {
+          "id_expediente": "143358",
+          "numero_expediente": "3718-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 927-2026 / Expediente 3718-D-2026"
+        },
+        {
+          "id_expediente": "143354",
+          "numero_expediente": "3714-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 741-2026 / Expediente 3714-D-2026"
+        },
+        {
+          "id_expediente": "143355",
+          "numero_expediente": "3715-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 740-2026 / Expediente 3715-D-2026"
+        },
+        {
+          "id_expediente": "143352",
+          "numero_expediente": "3712-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 739-2026 / Expediente 3712-D-2026"
+        },
+        {
+          "id_expediente": "143350",
+          "numero_expediente": "3710-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 926-2026 / Expediente 3710-D-2026"
+        },
+        {
+          "id_expediente": "143348",
+          "numero_expediente": "3708-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 925-2026 / Expediente 3708-D-2026"
+        },
+        {
+          "id_expediente": "143226",
+          "numero_expediente": "3592-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 738-2026 / Expediente 3592-D-2026"
+        },
+        {
+          "id_expediente": "",
+          "numero_expediente": "",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 736-2026 / Expediente 3604-D-2026"
+        },
+        {
+          "id_expediente": "143153",
+          "numero_expediente": "3521-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 907-2026 / Expediente 3521-D-2026"
+        },
+        {
+          "id_expediente": "142597",
+          "numero_expediente": "2988-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 908-2026 / Expediente 2988-D-2026"
+        },
+        {
+          "id_expediente": "143196",
+          "numero_expediente": "3563-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 924-2026 / Expediente 3563-D-2026"
+        },
+        {
+          "id_expediente": "142727",
+          "numero_expediente": "3113-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 737-2026 / Expediente 3113-D-2026"
+        },
+        {
+          "id_expediente": "139683",
+          "numero_expediente": "383-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 930-2026 / Expediente 383-D-2026"
+        },
+        {
+          "id_expediente": "143415",
+          "numero_expediente": "3771-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 653-2026 / Expediente 3771-D-2026"
+        },
+        {
+          "id_expediente": "143238",
+          "numero_expediente": "3604-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 736-2026 / Expediente 3604-D-2026"
+        },
+        {
           "id_expediente": "139856",
           "numero_expediente": "550-D-2026",
           "procesado": true,
@@ -83279,8 +83580,8 @@
           "descripcion": "Declaración nro. 792-2026 / Despacho 799-2026"
         },
         {
-          "id_expediente": "142427",
-          "numero_expediente": "2830-D-2026",
+          "id_expediente": "",
+          "numero_expediente": "",
           "procesado": true,
           "tipo": "SANCION DE UN DESPACHO",
           "descripcion": "Declaración nro. 655-2026 / Despacho 800-2026"
@@ -84112,6 +84413,62 @@
           "descripcion": "Ley con sanción inicial / Despacho 914-2026"
         },
         {
+          "id_expediente": "142427",
+          "numero_expediente": "2830-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 655-2026 / Despacho 800-2026"
+        },
+        {
+          "id_expediente": "143017",
+          "numero_expediente": "3392-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Declaración nro. 883-2026 / Despacho 947-2026"
+        },
+        {
+          "id_expediente": "141272",
+          "numero_expediente": "1795-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 698-2026 / Despacho 928-2026"
+        },
+        {
+          "id_expediente": "",
+          "numero_expediente": "",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 699-2026 / Despacho 928-2026"
+        },
+        {
+          "id_expediente": "142940",
+          "numero_expediente": "3318-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 700-2026 / Despacho 939-2026"
+        },
+        {
+          "id_expediente": "143087",
+          "numero_expediente": "3457-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 701-2026 / Despacho 934-2026"
+        },
+        {
+          "id_expediente": "143096",
+          "numero_expediente": "3466-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 702-2026 / Despacho 938-2026"
+        },
+        {
+          "id_expediente": "142135",
+          "numero_expediente": "2554-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 699-2026 / Despacho 935-2026"
+        },
+        {
           "id_expediente": "134832",
           "numero_expediente": "56-D-2025",
           "procesado": true,
@@ -84205,8 +84562,8 @@
           "alcance": "definitiva"
         },
         {
-          "id_expediente": "140303",
-          "numero_expediente": "947-O-2026",
+          "id_expediente": "",
+          "numero_expediente": "",
           "tipo": "SANCION DE UN EXPEDIENTE",
           "descripcion": "Declaración nro. 883-2026 / Expediente 947-O-2026",
           "alcance": "definitiva"
@@ -84244,6 +84601,13 @@
           "numero_expediente": "3554-D-2026",
           "tipo": "SANCION DE UN EXPEDIENTE",
           "descripcion": "Declaración nro. 888-2026 / Expediente 3554-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143231",
+          "numero_expediente": "3597-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 889-2026 / Expediente 3597-D-2026",
           "alcance": "definitiva"
         },
         {
@@ -84359,6 +84723,27 @@
           "alcance": "definitiva"
         },
         {
+          "id_expediente": "143292",
+          "numero_expediente": "3655-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 906-2026 / Expediente 3655-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143153",
+          "numero_expediente": "3521-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 907-2026 / Expediente 3521-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "142597",
+          "numero_expediente": "2988-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 908-2026 / Expediente 2988-D-2026",
+          "alcance": "definitiva"
+        },
+        {
           "id_expediente": "143092",
           "numero_expediente": "3462-D-2026",
           "tipo": "SANCION DE UN EXPEDIENTE",
@@ -84366,10 +84751,129 @@
           "alcance": "definitiva"
         },
         {
+          "id_expediente": "142503",
+          "numero_expediente": "2903-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 910-2026 / Expediente 2903-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "142621",
+          "numero_expediente": "3011-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 911-2026 / Expediente 3011-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143335",
+          "numero_expediente": "3695-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 912-2026 / Expediente 3695-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143154",
+          "numero_expediente": "3522-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 913-2026 / Expediente 3522-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143155",
+          "numero_expediente": "3523-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 914-2026 / Expediente 3523-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143180",
+          "numero_expediente": "3548-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 915-2026 / Expediente 3548-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143181",
+          "numero_expediente": "3549-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 916-2026 / Expediente 3549-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143281",
+          "numero_expediente": "3645-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 917-2026 / Expediente 3645-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143318",
+          "numero_expediente": "3679-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 918-2026 / Expediente 3679-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143336",
+          "numero_expediente": "3696-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 919-2026 / Expediente 3696-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143248",
+          "numero_expediente": "3613-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 920-2026 / Expediente 3613-D-2026",
+          "alcance": "definitiva"
+        },
+        {
           "id_expediente": "142409",
           "numero_expediente": "2812-D-2026",
           "tipo": "SANCION DE UN EXPEDIENTE",
           "descripcion": "Declaración nro. 921-2026 / Expediente 2812-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "142941",
+          "numero_expediente": "3319-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 922-2026 / Expediente 3319-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143339",
+          "numero_expediente": "3699-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 923-2026 / Expediente 3699-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143196",
+          "numero_expediente": "3563-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 924-2026 / Expediente 3563-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143348",
+          "numero_expediente": "3708-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 925-2026 / Expediente 3708-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143350",
+          "numero_expediente": "3710-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 926-2026 / Expediente 3710-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143358",
+          "numero_expediente": "3718-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 927-2026 / Expediente 3718-D-2026",
           "alcance": "definitiva"
         },
         {
@@ -84384,6 +84888,13 @@
           "numero_expediente": "3585-D-2026",
           "tipo": "SANCION DE UN EXPEDIENTE",
           "descripcion": "Declaración nro. 929-2026 / Expediente 3585-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "139683",
+          "numero_expediente": "383-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 930-2026 / Expediente 383-D-2026",
           "alcance": "definitiva"
         },
         {
@@ -84475,6 +84986,13 @@
           "numero_expediente": "3236-D-2026",
           "tipo": "SANCION DE UN EXPEDIENTE",
           "descripcion": "Ley nro. 7036 / Expediente 3236-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143415",
+          "numero_expediente": "3771-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 653-2026 / Expediente 3771-D-2026",
           "alcance": "definitiva"
         },
         {
@@ -84576,8 +85094,8 @@
           "alcance": "definitiva"
         },
         {
-          "id_expediente": "140279",
-          "numero_expediente": "928-D-2026",
+          "id_expediente": "",
+          "numero_expediente": "",
           "tipo": "SANCION DE UN EXPEDIENTE",
           "descripcion": "Resolución nro. 698-2026 / Expediente 928-D-2026",
           "alcance": "definitiva"
@@ -84688,10 +85206,59 @@
           "alcance": "definitiva"
         },
         {
+          "id_expediente": "143159",
+          "numero_expediente": "3527-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 718-2026 / Expediente 3527-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143169",
+          "numero_expediente": "3537-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 719-2026 / Expediente 3537-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143105",
+          "numero_expediente": "3475-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 720-2026 / Expediente 3475-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "141290",
+          "numero_expediente": "1812-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 721-2026 / Expediente 1812-D-2026",
+          "alcance": "definitiva"
+        },
+        {
           "id_expediente": "143064",
           "numero_expediente": "3435-D-2026",
           "tipo": "SANCION DE UN EXPEDIENTE",
           "descripcion": "Resolución nro. 722-2026 / Expediente 3435-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143240",
+          "numero_expediente": "3606-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 723-2026 / Expediente 3606-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143280",
+          "numero_expediente": "3643-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 724-2026 / Expediente 3643-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143021",
+          "numero_expediente": "3396-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 725-2026 / Expediente 3396-D-2026",
           "alcance": "definitiva"
         },
         {
@@ -84709,6 +85276,34 @@
           "alcance": "definitiva"
         },
         {
+          "id_expediente": "143342",
+          "numero_expediente": "3702-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 728-2026 / Expediente 3702-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "142746",
+          "numero_expediente": "3130-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 729-2026 / Expediente 3130-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143338",
+          "numero_expediente": "3698-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 730-2026 / Expediente 3698-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "141906",
+          "numero_expediente": "2353-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 731-2026 / Expediente 2353-D-2026",
+          "alcance": "definitiva"
+        },
+        {
           "id_expediente": "143069",
           "numero_expediente": "3439-D-2026",
           "tipo": "SANCION DE UN EXPEDIENTE",
@@ -84720,6 +85315,69 @@
           "numero_expediente": "3438-D-2026",
           "tipo": "SANCION DE UN EXPEDIENTE",
           "descripcion": "Resolución nro. 733-2026 / Expediente 3438-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143331",
+          "numero_expediente": "3691-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 734-2026 / Expediente 3691-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143332",
+          "numero_expediente": "3692-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 735-2026 / Expediente 3692-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "",
+          "numero_expediente": "",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 736-2026 / Expediente 3604-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143238",
+          "numero_expediente": "3604-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 736-2026 / Expediente 3604-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "142727",
+          "numero_expediente": "3113-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 737-2026 / Expediente 3113-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143226",
+          "numero_expediente": "3592-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 738-2026 / Expediente 3592-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143352",
+          "numero_expediente": "3712-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 739-2026 / Expediente 3712-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143355",
+          "numero_expediente": "3715-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 740-2026 / Expediente 3715-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143354",
+          "numero_expediente": "3714-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 741-2026 / Expediente 3714-D-2026",
           "alcance": "definitiva"
         },
         {
@@ -98733,8 +99391,8 @@
       ],
       "sanciones_despacho": [
         {
-          "id_expediente": "142427",
-          "numero_expediente": "2830-D-2026",
+          "id_expediente": "",
+          "numero_expediente": "",
           "tipo": "SANCION DE UN DESPACHO",
           "descripcion": "Declaración nro. 655-2026 / Despacho 800-2026"
         },
@@ -99435,6 +100093,12 @@
           "descripcion": "Declaración nro. 870-2026 / Despacho 913-2026"
         },
         {
+          "id_expediente": "143017",
+          "numero_expediente": "3392-D-2026",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Declaración nro. 883-2026 / Despacho 947-2026"
+        },
+        {
           "id_expediente": "141749",
           "numero_expediente": "2202-J-2026",
           "tipo": "SANCION DE UN DESPACHO",
@@ -99565,6 +100229,12 @@
           "numero_expediente": "2077-D-2026",
           "tipo": "SANCION DE UN DESPACHO",
           "descripcion": "Resolución nro. 654-2026 / Despacho 756-2026"
+        },
+        {
+          "id_expediente": "142427",
+          "numero_expediente": "2830-D-2026",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 655-2026 / Despacho 800-2026"
         },
         {
           "id_expediente": "139828",
@@ -99727,6 +100397,42 @@
           "numero_expediente": "1482-D-2026",
           "tipo": "SANCION DE UN DESPACHO",
           "descripcion": "Resolución nro. 682-2026 / Despacho 911-2026"
+        },
+        {
+          "id_expediente": "141272",
+          "numero_expediente": "1795-D-2026",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 698-2026 / Despacho 928-2026"
+        },
+        {
+          "id_expediente": "",
+          "numero_expediente": "",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 699-2026 / Despacho 928-2026"
+        },
+        {
+          "id_expediente": "142135",
+          "numero_expediente": "2554-D-2026",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 699-2026 / Despacho 935-2026"
+        },
+        {
+          "id_expediente": "142940",
+          "numero_expediente": "3318-D-2026",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 700-2026 / Despacho 939-2026"
+        },
+        {
+          "id_expediente": "143087",
+          "numero_expediente": "3457-D-2026",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 701-2026 / Despacho 934-2026"
+        },
+        {
+          "id_expediente": "143096",
+          "numero_expediente": "3466-D-2026",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 702-2026 / Despacho 938-2026"
         }
       ],
       "cambios_giro": [
@@ -99738,9 +100444,9 @@
         }
       ],
       "resumen_items_recinto": {
-        "total": 261,
-        "sanciones_expediente": 94,
-        "sanciones_despacho": 166,
+        "total": 312,
+        "sanciones_expediente": 137,
+        "sanciones_despacho": 174,
         "cambios_giro": 1
       }
     },
@@ -99748,11 +100454,11 @@
       "id_sesion": "1357",
       "nro_orden_lp": "85",
       "ano_parlamentario": "2026",
-      "fecha": "2026-12-09",
+      "fecha": "2026-12-10",
       "tipo": {
-        "id": "4",
-        "abreviatura": "ESP",
-        "descripcion": "ESPECIAL"
+        "id": "1",
+        "abreviatura": "ORD",
+        "descripcion": "ORDINARIA"
       },
       "datos_recinto": {
         "id_sesion_recinto": "",
@@ -100266,552 +100972,888 @@
           }
         ]
       },
-      "asuntos_considerados": [],
-      "sanciones": [],
+      "asuntos_considerados": [
+        {
+          "id_expediente": "135031",
+          "numero_expediente": "146-D-2025",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 798-2026 / Expediente 146-D-2025"
+        },
+        {
+          "id_expediente": "135134",
+          "numero_expediente": "287-D-2025",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 799-2026 / Expediente 287-D-2025"
+        },
+        {
+          "id_expediente": "134428",
+          "numero_expediente": "3406-D-2024",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 800-2026 / Expediente 3406-D-2024"
+        },
+        {
+          "id_expediente": "141209",
+          "numero_expediente": "1740-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Ley nro. 7049 / Expediente 1740-D-2026"
+        },
+        {
+          "id_expediente": "139843",
+          "numero_expediente": "518-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Ley nro. 7050 / Expediente 518-D-2026"
+        },
+        {
+          "id_expediente": "138896",
+          "numero_expediente": "2921-D-2025",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Ley nro. 7048 / Expediente 2921-D-2025"
+        },
+        {
+          "id_expediente": "131532",
+          "numero_expediente": "1621-P-2024",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Ley nro. 7047 / Expediente 1621-P-2024"
+        },
+        {
+          "id_expediente": "142141",
+          "numero_expediente": "2559-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Ley nro. 7046 / Expediente 2559-D-2026"
+        },
+        {
+          "id_expediente": "142448",
+          "numero_expediente": "2853-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Ley nro. 7045 / Expediente 2853-D-2026"
+        },
+        {
+          "id_expediente": "139537",
+          "numero_expediente": "249-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Ley nro. 7044 / Expediente 249-D-2026"
+        },
+        {
+          "id_expediente": "141224",
+          "numero_expediente": "1749-J-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Ley nro. 7043 / Expediente 1749-J-2026"
+        },
+        {
+          "id_expediente": "141223",
+          "numero_expediente": "1748-J-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Ley nro. 7042 / Expediente 1748-J-2026"
+        },
+        {
+          "id_expediente": "143430",
+          "numero_expediente": "3786-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Ley nro. 7041 / Expediente 3786-D-2026"
+        },
+        {
+          "id_expediente": "143394",
+          "numero_expediente": "3751-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 797-2026 / Expediente 3751-D-2026"
+        },
+        {
+          "id_expediente": "143410",
+          "numero_expediente": "3766-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 796-2026 / Expediente 3766-D-2026"
+        },
+        {
+          "id_expediente": "142240",
+          "numero_expediente": "2650-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 795-2026 / Expediente 2650-D-2026"
+        },
+        {
+          "id_expediente": "143301",
+          "numero_expediente": "3663-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 794-2026 / Expediente 3663-D-2026"
+        },
+        {
+          "id_expediente": "143324",
+          "numero_expediente": "3684-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 970-2026 / Expediente 3684-D-2026"
+        },
+        {
+          "id_expediente": "143406",
+          "numero_expediente": "3762-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 969-2026 / Expediente 3762-D-2026"
+        },
+        {
+          "id_expediente": "143257",
+          "numero_expediente": "3622-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 963-2026 / Expediente 3622-D-2026"
+        },
+        {
+          "id_expediente": "143259",
+          "numero_expediente": "3623-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 964-2026 / Expediente 3623-D-2026"
+        },
+        {
+          "id_expediente": "143397",
+          "numero_expediente": "3754-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 791-2026 / Expediente 3754-D-2026"
+        },
+        {
+          "id_expediente": "143399",
+          "numero_expediente": "3756-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 792-2026 / Expediente 3756-D-2026"
+        },
+        {
+          "id_expediente": "140222",
+          "numero_expediente": "881-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 965-2026 / Expediente 881-D-2026"
+        },
+        {
+          "id_expediente": "142561",
+          "numero_expediente": "2955-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 966-2026 / Expediente 2955-D-2026"
+        },
+        {
+          "id_expediente": "142823",
+          "numero_expediente": "3204-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 967-2026 / Expediente 3204-D-2026"
+        },
+        {
+          "id_expediente": "143058",
+          "numero_expediente": "3429-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 968-2026 / Expediente 3429-D-2026"
+        },
+        {
+          "id_expediente": "143393",
+          "numero_expediente": "3750-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 793-2026 / Expediente 3750-D-2026"
+        },
+        {
+          "id_expediente": "143145",
+          "numero_expediente": "3513-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 790-2026 / Expediente 3513-D-2026"
+        },
+        {
+          "id_expediente": "142858",
+          "numero_expediente": "3239-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 962-2026 / Expediente 3239-D-2026"
+        },
+        {
+          "id_expediente": "143395",
+          "numero_expediente": "3752-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 960-2026 / Expediente 3752-D-2026"
+        },
+        {
+          "id_expediente": "143380",
+          "numero_expediente": "3739-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 959-2026 / Expediente 3739-D-2026"
+        },
+        {
+          "id_expediente": "143376",
+          "numero_expediente": "3737-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 958-2026 / Expediente 3737-D-2026"
+        },
+        {
+          "id_expediente": "143392",
+          "numero_expediente": "3749-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 957-2026 / Expediente 3749-D-2026"
+        },
+        {
+          "id_expediente": "142566",
+          "numero_expediente": "2961-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 787-2026 / Expediente 2961-D-2026"
+        },
+        {
+          "id_expediente": "143390",
+          "numero_expediente": "3747-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 788-2026 / Expediente 3747-D-2026"
+        },
+        {
+          "id_expediente": "143383",
+          "numero_expediente": "3742-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 789-2026 / Expediente 3742-D-2026"
+        },
+        {
+          "id_expediente": "139726",
+          "numero_expediente": "538-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 961-2026 / Expediente 538-D-2026"
+        },
+        {
+          "id_expediente": "142134",
+          "numero_expediente": "2553-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 750-2026 / Despacho 916-2026"
+        },
+        {
+          "id_expediente": "142297",
+          "numero_expediente": "2705-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 751-2026 / Despacho 917-2026"
+        },
+        {
+          "id_expediente": "143000",
+          "numero_expediente": "3376-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 752-2026 / Despacho 918-2026"
+        },
+        {
+          "id_expediente": "142887",
+          "numero_expediente": "3267-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 753-2026 / Despacho 919-2026"
+        },
+        {
+          "id_expediente": "143019",
+          "numero_expediente": "3394-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 754-2026 / Despacho 920-2026"
+        },
+        {
+          "id_expediente": "143135",
+          "numero_expediente": "3504-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 755-2026 / Despacho 921-2026"
+        },
+        {
+          "id_expediente": "141768",
+          "numero_expediente": "2266-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Ley nro. 7037 / Despacho 970-2026"
+        },
+        {
+          "id_expediente": "138906",
+          "numero_expediente": "2931-D-2025",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Ley nro. 7038 / Despacho 971-2026"
+        },
+        {
+          "id_expediente": "142696",
+          "numero_expediente": "3084-J-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Ley nro. 7039 / Despacho 922-2026"
+        },
+        {
+          "id_expediente": "142294",
+          "numero_expediente": "2702-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Ley con sanción inicial / Despacho 941-2026"
+        },
+        {
+          "id_expediente": "140244",
+          "numero_expediente": "903-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Ley con sanción inicial / Despacho 942-2026"
+        },
+        {
+          "id_expediente": "142190",
+          "numero_expediente": "2603-J-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Ley nro. 7040 / Despacho 965-2026"
+        },
+        {
+          "id_expediente": "140758",
+          "numero_expediente": "1346-J-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Ley con sanción inicial / Despacho 966-2026"
+        },
+        {
+          "id_expediente": "134832",
+          "numero_expediente": "56-D-2025",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Ley con sanción inicial / Despacho 967-2026"
+        },
+        {
+          "id_expediente": "142711",
+          "numero_expediente": "3098-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Ley con sanción inicial / Despacho 968-2026"
+        },
+        {
+          "id_expediente": "140157",
+          "numero_expediente": "824-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Ley con sanción inicial / Despacho 969-2026"
+        },
+        {
+          "id_expediente": "139366",
+          "numero_expediente": "104-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 756-2026 / Despacho 929-2026"
+        },
+        {
+          "id_expediente": "139681",
+          "numero_expediente": "379-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 757-2026 / Despacho 930-2026"
+        },
+        {
+          "id_expediente": "142715",
+          "numero_expediente": "3102-P-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 758-2026 / Despacho 931-2026"
+        },
+        {
+          "id_expediente": "142876",
+          "numero_expediente": "3256-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 759-2026 / Despacho 932-2026"
+        },
+        {
+          "id_expediente": "143134",
+          "numero_expediente": "3503-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 760-2026 / Despacho 933-2026"
+        },
+        {
+          "id_expediente": "143061",
+          "numero_expediente": "3432-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 761-2026 / Despacho 936-2026"
+        },
+        {
+          "id_expediente": "142938",
+          "numero_expediente": "3316-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 762-2026 / Despacho 937-2026"
+        },
+        {
+          "id_expediente": "142006",
+          "numero_expediente": "2446-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 763-2026 / Despacho 940-2026"
+        },
+        {
+          "id_expediente": "142712",
+          "numero_expediente": "3099-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 764-2026 / Despacho 943-2026"
+        },
+        {
+          "id_expediente": "143062",
+          "numero_expediente": "3433-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 765-2026 / Despacho 944-2026"
+        }
+      ],
+      "sanciones": [
+        {
+          "id_expediente": "143392",
+          "numero_expediente": "3749-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 957-2026 / Expediente 3749-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143376",
+          "numero_expediente": "3737-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 958-2026 / Expediente 3737-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143380",
+          "numero_expediente": "3739-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 959-2026 / Expediente 3739-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143395",
+          "numero_expediente": "3752-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 960-2026 / Expediente 3752-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "139726",
+          "numero_expediente": "538-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 961-2026 / Expediente 538-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "142858",
+          "numero_expediente": "3239-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 962-2026 / Expediente 3239-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143257",
+          "numero_expediente": "3622-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 963-2026 / Expediente 3622-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143259",
+          "numero_expediente": "3623-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 964-2026 / Expediente 3623-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "140222",
+          "numero_expediente": "881-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 965-2026 / Expediente 881-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "142561",
+          "numero_expediente": "2955-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 966-2026 / Expediente 2955-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "142823",
+          "numero_expediente": "3204-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 967-2026 / Expediente 3204-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143058",
+          "numero_expediente": "3429-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 968-2026 / Expediente 3429-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143406",
+          "numero_expediente": "3762-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 969-2026 / Expediente 3762-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143324",
+          "numero_expediente": "3684-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Declaración nro. 970-2026 / Expediente 3684-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143430",
+          "numero_expediente": "3786-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Ley nro. 7041 / Expediente 3786-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "141223",
+          "numero_expediente": "1748-J-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Ley nro. 7042 / Expediente 1748-J-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "141224",
+          "numero_expediente": "1749-J-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Ley nro. 7043 / Expediente 1749-J-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "139537",
+          "numero_expediente": "249-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Ley nro. 7044 / Expediente 249-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "142448",
+          "numero_expediente": "2853-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Ley nro. 7045 / Expediente 2853-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "142141",
+          "numero_expediente": "2559-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Ley nro. 7046 / Expediente 2559-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "131532",
+          "numero_expediente": "1621-P-2024",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Ley nro. 7047 / Expediente 1621-P-2024",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "138896",
+          "numero_expediente": "2921-D-2025",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Ley nro. 7048 / Expediente 2921-D-2025",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "141209",
+          "numero_expediente": "1740-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Ley nro. 7049 / Expediente 1740-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "139843",
+          "numero_expediente": "518-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Ley nro. 7050 / Expediente 518-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "142566",
+          "numero_expediente": "2961-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 787-2026 / Expediente 2961-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143390",
+          "numero_expediente": "3747-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 788-2026 / Expediente 3747-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143383",
+          "numero_expediente": "3742-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 789-2026 / Expediente 3742-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143145",
+          "numero_expediente": "3513-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 790-2026 / Expediente 3513-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143397",
+          "numero_expediente": "3754-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 791-2026 / Expediente 3754-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143399",
+          "numero_expediente": "3756-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 792-2026 / Expediente 3756-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143393",
+          "numero_expediente": "3750-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 793-2026 / Expediente 3750-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143301",
+          "numero_expediente": "3663-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 794-2026 / Expediente 3663-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "142240",
+          "numero_expediente": "2650-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 795-2026 / Expediente 2650-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143410",
+          "numero_expediente": "3766-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 796-2026 / Expediente 3766-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "143394",
+          "numero_expediente": "3751-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 797-2026 / Expediente 3751-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "135031",
+          "numero_expediente": "146-D-2025",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 798-2026 / Expediente 146-D-2025",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "135134",
+          "numero_expediente": "287-D-2025",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 799-2026 / Expediente 287-D-2025",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "134428",
+          "numero_expediente": "3406-D-2024",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 800-2026 / Expediente 3406-D-2024",
+          "alcance": "definitiva"
+        }
+      ],
       "votaciones_nominales": [],
-      "sanciones_despacho": [],
+      "sanciones_despacho": [
+        {
+          "id_expediente": "142294",
+          "numero_expediente": "2702-D-2026",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Ley con sanción inicial / Despacho 941-2026"
+        },
+        {
+          "id_expediente": "140244",
+          "numero_expediente": "903-D-2026",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Ley con sanción inicial / Despacho 942-2026"
+        },
+        {
+          "id_expediente": "140758",
+          "numero_expediente": "1346-J-2026",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Ley con sanción inicial / Despacho 966-2026"
+        },
+        {
+          "id_expediente": "134832",
+          "numero_expediente": "56-D-2025",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Ley con sanción inicial / Despacho 967-2026"
+        },
+        {
+          "id_expediente": "142711",
+          "numero_expediente": "3098-D-2026",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Ley con sanción inicial / Despacho 968-2026"
+        },
+        {
+          "id_expediente": "140157",
+          "numero_expediente": "824-D-2026",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Ley con sanción inicial / Despacho 969-2026"
+        },
+        {
+          "id_expediente": "141768",
+          "numero_expediente": "2266-D-2026",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Ley nro. 7037 / Despacho 970-2026"
+        },
+        {
+          "id_expediente": "138906",
+          "numero_expediente": "2931-D-2025",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Ley nro. 7038 / Despacho 971-2026"
+        },
+        {
+          "id_expediente": "142696",
+          "numero_expediente": "3084-J-2026",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Ley nro. 7039 / Despacho 922-2026"
+        },
+        {
+          "id_expediente": "142190",
+          "numero_expediente": "2603-J-2026",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Ley nro. 7040 / Despacho 965-2026"
+        },
+        {
+          "id_expediente": "142134",
+          "numero_expediente": "2553-D-2026",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 750-2026 / Despacho 916-2026"
+        },
+        {
+          "id_expediente": "142297",
+          "numero_expediente": "2705-D-2026",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 751-2026 / Despacho 917-2026"
+        },
+        {
+          "id_expediente": "143000",
+          "numero_expediente": "3376-D-2026",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 752-2026 / Despacho 918-2026"
+        },
+        {
+          "id_expediente": "142887",
+          "numero_expediente": "3267-D-2026",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 753-2026 / Despacho 919-2026"
+        },
+        {
+          "id_expediente": "143019",
+          "numero_expediente": "3394-D-2026",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 754-2026 / Despacho 920-2026"
+        },
+        {
+          "id_expediente": "143135",
+          "numero_expediente": "3504-D-2026",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 755-2026 / Despacho 921-2026"
+        },
+        {
+          "id_expediente": "139366",
+          "numero_expediente": "104-D-2026",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 756-2026 / Despacho 929-2026"
+        },
+        {
+          "id_expediente": "139681",
+          "numero_expediente": "379-D-2026",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 757-2026 / Despacho 930-2026"
+        },
+        {
+          "id_expediente": "142715",
+          "numero_expediente": "3102-P-2026",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 758-2026 / Despacho 931-2026"
+        },
+        {
+          "id_expediente": "142876",
+          "numero_expediente": "3256-D-2026",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 759-2026 / Despacho 932-2026"
+        },
+        {
+          "id_expediente": "143134",
+          "numero_expediente": "3503-D-2026",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 760-2026 / Despacho 933-2026"
+        },
+        {
+          "id_expediente": "143061",
+          "numero_expediente": "3432-D-2026",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 761-2026 / Despacho 936-2026"
+        },
+        {
+          "id_expediente": "142938",
+          "numero_expediente": "3316-D-2026",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 762-2026 / Despacho 937-2026"
+        },
+        {
+          "id_expediente": "142006",
+          "numero_expediente": "2446-D-2026",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 763-2026 / Despacho 940-2026"
+        },
+        {
+          "id_expediente": "142712",
+          "numero_expediente": "3099-D-2026",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 764-2026 / Despacho 943-2026"
+        },
+        {
+          "id_expediente": "143062",
+          "numero_expediente": "3433-D-2026",
+          "tipo": "SANCION DE UN DESPACHO",
+          "descripcion": "Resolución nro. 765-2026 / Despacho 944-2026"
+        }
+      ],
       "cambios_giro": [],
       "resumen_items_recinto": {
-        "total": 0,
-        "sanciones_expediente": 0,
-        "sanciones_despacho": 0,
-        "cambios_giro": 0
-      }
-    },
-    {
-      "id_sesion": "1356",
-      "nro_orden_lp": "84",
-      "ano_parlamentario": "2026",
-      "fecha": "2026-12-10",
-      "tipo": {
-        "id": "1",
-        "abreviatura": "ORD",
-        "descripcion": "ORDINARIA"
-      },
-      "datos_recinto": {
-        "id_sesion_recinto": "",
-        "periodo": "",
-        "fecha": "",
-        "reunion": ""
-      },
-      "realizada": true,
-      "criterio_realizada": "presentismo_quorum",
-      "documentos": {
-        "acuerdo_labor": {
-          "id_documento": "229607",
-          "url": "https://parlamentaria.legislatura.gob.ar/pages/download.aspx?IdDoc=229607"
-        },
-        "informe_prelabor": {
-          "id_documento": "229566",
-          "url": "https://parlamentaria.legislatura.gob.ar/pages/download.aspx?IdDoc=229566"
-        },
-        "version_taquigrafica": null,
-        "asuntos_considerados": null
-      },
-      "urls": {
-        "votaciones": "https://parlamentaria.legislatura.gob.ar/pages/sesion_votaciones.aspx?IdSesion=1356",
-        "info_sesion": "https://parlamentaria.legislatura.gob.ar/InfoSesion/1356",
-        "reporte_presentismo": "https://parlamentaria.legislatura.gob.ar/ReportesPDFGen/VisualizadorReportes.aspx?iTipoReporte=100&IdSesion=1356"
-      },
-      "presentismo": {
-        "total": 60,
-        "presentes": 60,
-        "ausentes": 0,
-        "porcentaje_asistencia": 100.0,
-        "presidente": "Clara Muzzio",
-        "secretarios": "Pablo Schillagi Christian Gribaudo Augusto Misch",
-        "registros": [
-          {
-            "id_legislador": "30922",
-            "nombre": "EDGARDO NESTOR",
-            "apellido": "ALIFRACO",
-            "bloque": "Confianza y Desarrollo",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30946",
-            "nombre": "Laura",
-            "apellido": "Alonso",
-            "bloque": "Vamos por más",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30680",
-            "nombre": "JUAN PABLO",
-            "apellido": "ARENAZA",
-            "bloque": "La Libertad avanza",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30841",
-            "nombre": "MATÍAS",
-            "apellido": "BARROETAVEÑA",
-            "bloque": "Fuerza por Buenos Aires",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30949",
-            "nombre": "Vanina",
-            "apellido": "Biasi",
-            "bloque": "Frente de Izquierda de los Trabajadores / PO",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30844",
-            "nombre": "MARÍA",
-            "apellido": "BIELLI",
-            "bloque": "Fuerza por Buenos Aires",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30943",
-            "nombre": "Francisco",
-            "apellido": "Caporiccio",
-            "bloque": "Fuerza por Buenos Aires",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30847",
-            "nombre": "EUGENIO",
-            "apellido": "CASIELLES",
-            "bloque": "Transformación",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30912",
-            "nombre": "ALDANA BELÉN",
-            "apellido": "CRUCITTA",
-            "bloque": "Ciudadanos Unidos / UCR",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30848",
-            "nombre": "JUAN FACUNDO",
-            "apellido": "DEL GAISO",
-            "bloque": "Vamos por más",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30913",
-            "nombre": "PABLO ALEJANDRO",
-            "apellido": "DONATI",
-            "bloque": "Vamos por más",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30951",
-            "nombre": "Marcelo Gregorio",
-            "apellido": "Ernst",
-            "bloque": "La Libertad avanza",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30935",
-            "nombre": "Juan Ignacio",
-            "apellido": "Fernández",
-            "bloque": "La Libertad avanza",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30880",
-            "nombre": "EMMANUEL",
-            "apellido": "FERRARIO",
-            "bloque": "Confianza y Desarrollo",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30561",
-            "nombre": "CLAUDIO AMÉRICO",
-            "apellido": "FERREÑO",
-            "bloque": "Fuerza por Buenos Aires",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30947",
-            "nombre": "Rocío",
-            "apellido": "Figueroa",
-            "bloque": "Vamos por más",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30899",
-            "nombre": "REBECA",
-            "apellido": "FLEITAS",
-            "bloque": "La Libertad avanza",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30933",
-            "nombre": "Andrea",
-            "apellido": "Freguia",
-            "bloque": "La Libertad avanza",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30916",
-            "nombre": "VICTORIA",
-            "apellido": "FREIRE",
-            "bloque": "Fuerza por Buenos Aires",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30906",
-            "nombre": "PATRICIA INÉS",
-            "apellido": "GLIZE",
-            "bloque": "Vamos por más",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30939",
-            "nombre": "Andrea Mariana",
-            "apellido": "González",
-            "bloque": "Fuerza por Buenos Aires",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30915",
-            "nombre": "ALEJANDRO OMAR",
-            "apellido": "GRILLO",
-            "bloque": "Fuerza por Buenos Aires",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30896",
-            "nombre": "BERENICE",
-            "apellido": "IAÑEZ",
-            "bloque": "Fuerza por Buenos Aires",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30910",
-            "nombre": "SILVIA",
-            "apellido": "IMAS",
-            "bloque": "La Libertad avanza",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30886",
-            "nombre": "MARINA",
-            "apellido": "KIENAST",
-            "bloque": "La Libertad avanza",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30918",
-            "nombre": "ANDRÉS",
-            "apellido": "LA BLUNDA",
-            "bloque": "Fuerza por Buenos Aires",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30914",
-            "nombre": "MATÍAS",
-            "apellido": "LAMMENS",
-            "bloque": "Fuerza por Buenos Aires",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30853",
-            "nombre": "MATÍAS DAMIÁN",
-            "apellido": "LÓPEZ",
-            "bloque": "Vamos por más",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30944",
-            "nombre": "Silvia",
-            "apellido": "Lospennato",
-            "bloque": "Vamos por más",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30911",
-            "nombre": "FRANCISCO",
-            "apellido": "LOUPIAS",
-            "bloque": "Ciudadanos Unidos / UCR",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30878",
-            "nombre": "AMANDA",
-            "apellido": "MARTÍN",
-            "bloque": "Frente de Izquierda de los Trabajadores / PO",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30938",
-            "nombre": "Federico",
-            "apellido": "Mochi",
-            "bloque": "Fuerza por Buenos Aires",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30892",
-            "nombre": "JUAN PABLO",
-            "apellido": "MODARELLI",
-            "bloque": "Fuerza por Buenos Aires",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30908",
-            "nombre": "MARÍA FERNANDA",
-            "apellido": "MOLLARD",
-            "bloque": "Ciudadanos Unidos / UCR",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30898",
-            "nombre": "LUCÍA",
-            "apellido": "MONTENEGRO",
-            "bloque": "La Libertad avanza",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30907",
-            "nombre": "SEBASTIÁN",
-            "apellido": "NAGATA",
-            "bloque": "Confianza y Desarrollo",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30936",
-            "nombre": "Claudia",
-            "apellido": "Negri",
-            "bloque": "Fuerza por Buenos Aires",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30716",
-            "nombre": "CLAUDIA",
-            "apellido": "NEIRA",
-            "bloque": "Fuerza por Buenos Aires",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30887",
-            "nombre": "DARÍO HUGO",
-            "apellido": "NIETO",
-            "bloque": "Vamos por más",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30742",
-            "nombre": "MARÍA GRACIELA",
-            "apellido": "OCAÑA",
-            "bloque": "Confianza y Desarrollo",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30932",
-            "nombre": "Nicolás",
-            "apellido": "Pakgojz",
-            "bloque": "La Libertad avanza",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30909",
-            "nombre": "IGNACIO JOSÉ",
-            "apellido": "PARERA",
-            "bloque": "Vamos por más",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30931",
-            "nombre": "Solana",
-            "apellido": "Pelayo",
-            "bloque": "La Libertad avanza",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30917",
-            "nombre": "GRACIANA",
-            "apellido": "PEÑAFORT",
-            "bloque": "Fuerza por Buenos Aires",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30921",
-            "nombre": "MARÍA DEL PILAR",
-            "apellido": "RAMÍREZ",
-            "bloque": "La Libertad avanza",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30923",
-            "nombre": "SANDRA MÓNICA",
-            "apellido": "REY",
-            "bloque": "La Libertad avanza",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30950",
-            "nombre": "Horacio",
-            "apellido": "Rodríguez Larreta",
-            "bloque": "Confianza y Desarrollo",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30942",
-            "nombre": "Bárbara",
-            "apellido": "Rossen",
-            "bloque": "Fuerza por Buenos Aires",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30900",
-            "nombre": "LEONARDO",
-            "apellido": "SAIFERT",
-            "bloque": "La Libertad avanza",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30941",
-            "nombre": "Alejandro",
-            "apellido": "Salvatierra",
-            "bloque": "Fuerza por Buenos Aires",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30823",
-            "nombre": "LEANDRO",
-            "apellido": "SANTORO",
-            "bloque": "Fuerza por Buenos Aires",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30905",
-            "nombre": "SERGIO HERNÁN",
-            "apellido": "SICILIANO",
-            "bloque": "Vamos por más",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30814",
-            "nombre": "GUILLERMO",
-            "apellido": "SUÁREZ",
-            "bloque": "Ciudadanos Unidos / UCR",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30948",
-            "nombre": "Guadalupe",
-            "apellido": "Tagliaferri",
-            "bloque": "Confianza y Desarrollo",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30858",
-            "nombre": "MANUELA",
-            "apellido": "THOURTE",
-            "bloque": "Ciudadanos Unidos / UCR",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30799",
-            "nombre": "MARÍA MAGDALENA",
-            "apellido": "TIESSO",
-            "bloque": "Fuerza por Buenos Aires",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30934",
-            "nombre": "Diego",
-            "apellido": "Vartabedian",
-            "bloque": "La Libertad avanza",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30919",
-            "nombre": "DELFINA",
-            "apellido": "VELÁZQUEZ",
-            "bloque": "Fuerza por Buenos Aires",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30859",
-            "nombre": "GIMENA",
-            "apellido": "VILLAFRUELA",
-            "bloque": "Vamos por más",
-            "id_estado": "1",
-            "estado": "Presente"
-          },
-          {
-            "id_legislador": "30952",
-            "nombre": "Waldo",
-            "apellido": "Wolff",
-            "bloque": "Vamos por más",
-            "id_estado": "1",
-            "estado": "Presente"
-          }
-        ]
-      },
-      "asuntos_considerados": [],
-      "sanciones": [],
-      "votaciones_nominales": [],
-      "sanciones_despacho": [],
-      "cambios_giro": [],
-      "resumen_items_recinto": {
-        "total": 0,
-        "sanciones_expediente": 0,
-        "sanciones_despacho": 0,
+        "total": 64,
+        "sanciones_expediente": 38,
+        "sanciones_despacho": 26,
         "cambios_giro": 0
       }
     }
@@ -100829,8 +101871,8 @@
     "fuente_tipo_item": "GetAsuntoConsideradoItemByIdSesion",
     "tipos_oficiales_observados": {
       "cambio de giro": 45,
-      "sancion de un despacho": 921,
-      "sancion de un expediente": 860
+      "sancion de un despacho": 955,
+      "sancion de un expediente": 941
     },
     "alcance_sancion": "inicial, definitiva o no_especificada según descripción oficial"
   }

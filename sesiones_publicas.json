@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado_en": "2026-12-16T03:47:15-03:00",
+  "actualizado_en": "2026-12-16T18:56:05-03:00",
   "fuente": {
     "organismo": "Legislatura de la Ciudad Autónoma de Buenos Aires",
     "sistema": "Sistema de Consultas Parlamentarias",
@@ -100475,7 +100475,10 @@
         },
         "informe_prelabor": null,
         "version_taquigrafica": null,
-        "asuntos_considerados": null
+        "asuntos_considerados": {
+          "id_documento": "229638",
+          "url": "https://parlamentaria.legislatura.gob.ar/pages/download.aspx?IdDoc=229638"
+        }
       },
       "urls": {
         "votaciones": "https://parlamentaria.legislatura.gob.ar/pages/sesion_votaciones.aspx?IdSesion=1357",

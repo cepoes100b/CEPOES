@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generado_en": "2026-12-15T11:14:25.058678+00:00",
+  "generado_en": "2026-12-16T07:02:42.161822+00:00",
   "persona": "Claudia Negri",
   "anio": 2026,
   "auditoria_confirmada": true,
@@ -10,9 +10,9 @@
     "completo": true,
     "limite_solicitado": 10000,
     "fecha_mas_antigua_obtenida": "2024-04-05",
-    "fecha_mas_reciente_obtenida": "2026-12-14",
-    "ids_del_anio_en_ventana": 3871,
-    "ids_revisados_acumulados": 3871,
+    "fecha_mas_reciente_obtenida": "2026-12-15",
+    "ids_del_anio_en_ventana": 3876,
+    "ids_revisados_acumulados": 3876,
     "fichas_fallidas_en_corrida": []
   },
   "resumen": {
@@ -96,8 +96,8 @@
     "id_sesion": "1357",
     "fecha": "2026-12-10",
     "realizada": true,
-    "asuntos_considerados": 64,
-    "sanciones": 38,
+    "asuntos_considerados": 110,
+    "sanciones": 67,
     "votaciones_nominales": 0,
     "version_taquigrafica_disponible": false
   },
@@ -168,14 +168,14 @@
       "tipo_oficial": "LEY",
       "estado_actual": "ingresado",
       "etapa_ciclo": "en_comision",
-      "ubicacion": "DGDP",
+      "ubicacion": "SP",
       "giros": [
         "(GIRO AUN NO ASIGNADO)"
       ],
       "ultimo_movimiento": {
-        "fecha": "2026-12-03",
-        "oficina": "DGDP",
-        "descripcion": "ESPERANDO ASIGNACION DE GIRO (ESPERANDO RECEPCION)"
+        "fecha": "2026-12-15",
+        "oficina": "SP",
+        "descripcion": "ESPERANDO FIRMA DE ASIGNACION DE GIRO (ESPERANDO RECEPCION)"
       },
       "evidencia_sancion": false,
       "fuentes_sancion": [],

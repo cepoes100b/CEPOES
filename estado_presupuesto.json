@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "descargado": "2026-12-17T00:37:05.557628+00:00",
+  "descargado": "2026-12-17T22:28:34.365907+00:00",
   "ejercicio": 2026,
   "trimestre": 3,
   "fuente": "BA Data · Ministerio de Hacienda y Finanzas GCBA",
   "dataset_ejecutado": {
     "url": "https://data.buenosaires.gob.ar/dataset/presupuesto-ejecutado",
-    "updated": "2026-12-09T13:47:31.424685",
+    "updated": "2026-12-17T13:57:08.920360",
     "resource": {
       "id": "c36f2e08-e8a8-4b4f-aed8-91646e2b791b",
       "name": "Presupuesto Ejecutado 2026 Tercer Trimestre (CSV)",

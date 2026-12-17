@@ -11,11 +11,11 @@
   },
   "budget_feature": {
     "enabled": true,
-    "label": "En debate · Presupuesto 2027",
+    "label": "Presupuesto 2027",
     "title": "Presupuesto 2027: qué Ciudad se financia",
     "summary": "Qué se prioriza, cómo se financia y qué llega a los barrios. Un análisis de salud, educación, vivienda, transporte y el conjunto del presupuesto, con gráficos y propuestas de 100 Barrios.",
     "url": "/presupuesto/2027/",
-    "period": "Proyecto en discusión legislativa",
+    "period": "Ley 7022 · Publicada el 16/12/2026",
     "cta": "Explorar el presupuesto →",
     "secondary_url": "/presupuesto/2027/salud/",
     "secondary_cta": "Especial Salud →",

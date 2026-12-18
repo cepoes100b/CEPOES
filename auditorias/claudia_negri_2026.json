@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generado_en": "2026-12-18T00:04:40.899341+00:00",
+  "generado_en": "2026-12-18T18:36:29.544646+00:00",
   "persona": "Claudia Negri",
   "anio": 2026,
   "auditoria_confirmada": true,
@@ -10,9 +10,9 @@
     "completo": true,
     "limite_solicitado": 10000,
     "fecha_mas_antigua_obtenida": "2024-04-05",
-    "fecha_mas_reciente_obtenida": "2026-12-17",
-    "ids_del_anio_en_ventana": 3882,
-    "ids_revisados_acumulados": 3882,
+    "fecha_mas_reciente_obtenida": "2026-12-18",
+    "ids_del_anio_en_ventana": 3883,
+    "ids_revisados_acumulados": 3883,
     "fichas_fallidas_en_corrida": []
   },
   "resumen": {

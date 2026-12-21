@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generado_en": "2026-12-19T00:07:34.937334+00:00",
+  "generado_en": "2026-12-21T22:05:25.747564+00:00",
   "persona": "Claudia Negri",
   "anio": 2026,
   "auditoria_confirmada": true,
@@ -9,42 +9,88 @@
     "anio": 2026,
     "completo": true,
     "limite_solicitado": 10000,
-    "fecha_mas_antigua_obtenida": "2024-04-05",
-    "fecha_mas_reciente_obtenida": "2026-12-18",
-    "ids_del_anio_en_ventana": 3887,
-    "ids_revisados_acumulados": 3887,
+    "fecha_mas_antigua_obtenida": "2024-04-08",
+    "fecha_mas_reciente_obtenida": "2026-12-21",
+    "ids_del_anio_en_ventana": 3894,
+    "ids_revisados_acumulados": 3894,
     "fichas_fallidas_en_corrida": []
   },
   "resumen": {
-    "expedientes_seguimiento_institucional": 258,
-    "expedientes_auditados": 258,
+    "expedientes_seguimiento_institucional": 260,
+    "expedientes_auditados": 260,
     "autoría_principal": 49,
-    "coautoría": 209,
-    "fichas_oficiales_completas": 258,
+    "coautoría": 211,
+    "fichas_oficiales_completas": 260,
     "con_evidencia_sancion": 117,
     "problemas": 0
   },
   "por_tipo": {
-    "DECLARACION": 107,
-    "RESOLUCION": 83,
+    "DECLARACION": 108,
+    "RESOLUCION": 84,
     "LEY": 68
   },
   "por_estado_actual": {
-    "en_comision": 123,
-    "archivado": 95,
-    "sancionado": 32,
-    "ingresado": 5,
+    "en_comision": 124,
+    "archivado": 96,
+    "sancionado": 31,
+    "ingresado": 6,
     "con_dictamen": 3
   },
   "por_etapa_ciclo": {
-    "en_comision": 128,
-    "archivado": 95,
-    "sancionado": 32,
+    "en_comision": 130,
+    "archivado": 96,
+    "sancionado": 31,
     "con_dictamen": 3
   },
   "control_832_2026": {
-    "encontrados": 1,
+    "encontrados": 2,
     "expedientes": [
+      {
+        "id_expediente": "143478",
+        "numero": "3832-D-2026",
+        "fecha_ingreso": "2026-12-21T11:54:42",
+        "sumario": "INFORMES REFERIDOS A LA NO RENOVACIÓN DE CONTRATOS DE TRABAJADORES Y TRABAJADORAS ADMINISTRATIVAS Y PROMOTORAS DE LA SALUD DE DISTINTOS CENTROS DE SALUD Y ACCIÓN COMUNITARIA (CESAC) Y HOSPITALES DE LA CIUDAD",
+        "rol_claudia": "coautora",
+        "rol_recalculado": "coautora",
+        "autoría_confirmada": true,
+        "rol_consistente": true,
+        "autores": [
+          "VELÁZQUEZ, DELFINA",
+          "BARROETAVEÑA, MATÍAS",
+          "BIELLI, MARÍA",
+          "CAPORICCIO, FRANCISCO",
+          "FREIRE, VICTORIA",
+          "GONZÁLEZ, ANDREA MARIANA",
+          "LA BLUNDA, ANDRÉS",
+          "MODARELLI, JUAN PABLO",
+          "NEGRI, CLAUDIA",
+          "PEÑAFORT, GRACIANA",
+          "SALVATIERRA, ALEJANDRO",
+          "TIESSO, MARÍA MAGDALENA"
+        ],
+        "cantidad_autores": 12,
+        "tipo_oficial": "RESOLUCION",
+        "estado_actual": "ingresado",
+        "etapa_ciclo": "en_comision",
+        "ubicacion": "SP",
+        "giros": [
+          "(GIRO AUN NO ASIGNADO)"
+        ],
+        "ultimo_movimiento": {
+          "fecha": "2026-12-21",
+          "oficina": "SP",
+          "descripcion": "ESPERANDO FIRMA DE ASIGNACION DE GIRO (ESPERANDO RECEPCION)"
+        },
+        "evidencia_sancion": false,
+        "fuentes_sancion": [],
+        "fuentes_captura": [
+          "radar_ingresos",
+          "seguimiento_institucional"
+        ],
+        "ficha_oficial_completa": true,
+        "url_expediente": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=143478",
+        "es_832_2026": true
+      },
       {
         "id_expediente": "140164",
         "numero": "832-D-2026",
@@ -103,6 +149,98 @@
   },
   "problemas": [],
   "expedientes": [
+    {
+      "id_expediente": "143478",
+      "numero": "3832-D-2026",
+      "fecha_ingreso": "2026-12-21T11:54:42",
+      "sumario": "INFORMES REFERIDOS A LA NO RENOVACIÓN DE CONTRATOS DE TRABAJADORES Y TRABAJADORAS ADMINISTRATIVAS Y PROMOTORAS DE LA SALUD DE DISTINTOS CENTROS DE SALUD Y ACCIÓN COMUNITARIA (CESAC) Y HOSPITALES DE LA CIUDAD",
+      "rol_claudia": "coautora",
+      "rol_recalculado": "coautora",
+      "autoría_confirmada": true,
+      "rol_consistente": true,
+      "autores": [
+        "VELÁZQUEZ, DELFINA",
+        "BARROETAVEÑA, MATÍAS",
+        "BIELLI, MARÍA",
+        "CAPORICCIO, FRANCISCO",
+        "FREIRE, VICTORIA",
+        "GONZÁLEZ, ANDREA MARIANA",
+        "LA BLUNDA, ANDRÉS",
+        "MODARELLI, JUAN PABLO",
+        "NEGRI, CLAUDIA",
+        "PEÑAFORT, GRACIANA",
+        "SALVATIERRA, ALEJANDRO",
+        "TIESSO, MARÍA MAGDALENA"
+      ],
+      "cantidad_autores": 12,
+      "tipo_oficial": "RESOLUCION",
+      "estado_actual": "ingresado",
+      "etapa_ciclo": "en_comision",
+      "ubicacion": "SP",
+      "giros": [
+        "(GIRO AUN NO ASIGNADO)"
+      ],
+      "ultimo_movimiento": {
+        "fecha": "2026-12-21",
+        "oficina": "SP",
+        "descripcion": "ESPERANDO FIRMA DE ASIGNACION DE GIRO (ESPERANDO RECEPCION)"
+      },
+      "evidencia_sancion": false,
+      "fuentes_sancion": [],
+      "fuentes_captura": [
+        "radar_ingresos",
+        "seguimiento_institucional"
+      ],
+      "ficha_oficial_completa": true,
+      "url_expediente": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=143478",
+      "es_832_2026": true
+    },
+    {
+      "id_expediente": "143477",
+      "numero": "3831-D-2026",
+      "fecha_ingreso": "2026-12-21T11:46:18",
+      "sumario": "PREOCUPACIÓN POR LA NO RENOVACIÓN DE CONTRATOS DE TRABAJADORES Y TRABAJADORAS ADMINISTRATIVAS Y PROMOTORAS DE LA SALUD DE DISTINTOS CENTROS DE SALUD Y ACCIÓN COMUNITARIA (CESAC) Y HOSPITALES PÚBLICOS DE LA CIUDAD",
+      "rol_claudia": "coautora",
+      "rol_recalculado": "coautora",
+      "autoría_confirmada": true,
+      "rol_consistente": true,
+      "autores": [
+        "VELÁZQUEZ, DELFINA",
+        "BARROETAVEÑA, MATÍAS",
+        "BIELLI, MARÍA",
+        "CAPORICCIO, FRANCISCO",
+        "FREIRE, VICTORIA",
+        "GONZÁLEZ, ANDREA MARIANA",
+        "LA BLUNDA, ANDRÉS",
+        "MODARELLI, JUAN PABLO",
+        "NEGRI, CLAUDIA",
+        "PEÑAFORT, GRACIANA",
+        "SALVATIERRA, ALEJANDRO",
+        "TIESSO, MARÍA MAGDALENA"
+      ],
+      "cantidad_autores": 12,
+      "tipo_oficial": "DECLARACION",
+      "estado_actual": "ingresado",
+      "etapa_ciclo": "en_comision",
+      "ubicacion": "SP",
+      "giros": [
+        "(GIRO AUN NO ASIGNADO)"
+      ],
+      "ultimo_movimiento": {
+        "fecha": "2026-12-21",
+        "oficina": "SP",
+        "descripcion": "ESPERANDO FIRMA DE ASIGNACION DE GIRO (ESPERANDO RECEPCION)"
+      },
+      "evidencia_sancion": false,
+      "fuentes_sancion": [],
+      "fuentes_captura": [
+        "radar_ingresos",
+        "seguimiento_institucional"
+      ],
+      "ficha_oficial_completa": true,
+      "url_expediente": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=143477",
+      "es_832_2026": false
+    },
     {
       "id_expediente": "143440",
       "numero": "3795-D-2026",
@@ -166,16 +304,19 @@
       ],
       "cantidad_autores": 5,
       "tipo_oficial": "LEY",
-      "estado_actual": "ingresado",
+      "estado_actual": "en_comision",
       "etapa_ciclo": "en_comision",
-      "ubicacion": "MEP",
+      "ubicacion": "DISCAPACIDAD",
       "giros": [
-        "(GIRO AUN NO ASIGNADO)"
+        "DISCAPACIDAD",
+        "OBRAS Y SERVICIOS PÚBLICOS",
+        "TRÁNSITO Y TRANSPORTE",
+        "PRESUPUESTO, HACIENDA, ADMINISTRACIÓN FINANCIERA Y POLÍTICA TRIBUTARIA"
       ],
       "ultimo_movimiento": {
-        "fecha": "2026-12-16",
-        "oficina": "MEP",
-        "descripcion": "ESPERANDO ENVIO A COMISION (ESPERANDO RECEPCION)"
+        "fecha": "2026-12-21",
+        "oficina": "DISCAPACIDAD",
+        "descripcion": "EN COMISION (ESPERANDO RECEPCION)"
       },
       "evidencia_sancion": false,
       "fuentes_sancion": [],
@@ -3717,21 +3858,19 @@
       ],
       "cantidad_autores": 2,
       "tipo_oficial": "LEY",
-      "estado_actual": "sancionado",
-      "etapa_ciclo": "sancionado",
-      "ubicacion": "MEP",
+      "estado_actual": "archivado",
+      "etapa_ciclo": "archivado",
+      "ubicacion": "ARCHIVO",
       "giros": [
         "SALUD"
       ],
       "ultimo_movimiento": {
-        "fecha": "2026-10-30",
-        "oficina": "MEP",
-        "descripcion": "SANCIONADO. EN MEP ESPERANDO COMUNICACION CON EL PE U OTRAS ENTIDADES"
+        "fecha": "2026-12-21",
+        "oficina": "ARCHIVO",
+        "descripcion": "EN ARCHIVO. ESPERANDO INGRESO DE DATOS BANK (ESPERANDO RECEPCION)"
       },
       "evidencia_sancion": true,
       "fuentes_sancion": [
-        "estado_actual",
-        "etapa_ciclo",
         "ficha_oficial.hitos.tuvo_sancion",
         "ficha_oficial.sanciones",
         "actividad_recinto"

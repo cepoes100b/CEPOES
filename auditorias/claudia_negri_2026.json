@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generado_en": "2026-12-21T22:05:25.747564+00:00",
+  "generado_en": "2026-12-22T20:16:59.277855+00:00",
   "persona": "Claudia Negri",
   "anio": 2026,
   "auditoria_confirmada": true,
@@ -10,9 +10,9 @@
     "completo": true,
     "limite_solicitado": 10000,
     "fecha_mas_antigua_obtenida": "2024-04-08",
-    "fecha_mas_reciente_obtenida": "2026-12-21",
-    "ids_del_anio_en_ventana": 3894,
-    "ids_revisados_acumulados": 3894,
+    "fecha_mas_reciente_obtenida": "2026-12-22",
+    "ids_del_anio_en_ventana": 3897,
+    "ids_revisados_acumulados": 3897,
     "fichas_fallidas_en_corrida": []
   },
   "resumen": {
@@ -72,14 +72,14 @@
         "tipo_oficial": "RESOLUCION",
         "estado_actual": "ingresado",
         "etapa_ciclo": "en_comision",
-        "ubicacion": "SP",
+        "ubicacion": "MEP",
         "giros": [
           "(GIRO AUN NO ASIGNADO)"
         ],
         "ultimo_movimiento": {
-          "fecha": "2026-12-21",
-          "oficina": "SP",
-          "descripcion": "ESPERANDO FIRMA DE ASIGNACION DE GIRO (ESPERANDO RECEPCION)"
+          "fecha": "2026-12-22",
+          "oficina": "MEP",
+          "descripcion": "ESPERANDO ENVIO A COMISION (ESPERANDO RECEPCION)"
         },
         "evidencia_sancion": false,
         "fuentes_sancion": [],
@@ -176,14 +176,14 @@
       "tipo_oficial": "RESOLUCION",
       "estado_actual": "ingresado",
       "etapa_ciclo": "en_comision",
-      "ubicacion": "SP",
+      "ubicacion": "MEP",
       "giros": [
         "(GIRO AUN NO ASIGNADO)"
       ],
       "ultimo_movimiento": {
-        "fecha": "2026-12-21",
-        "oficina": "SP",
-        "descripcion": "ESPERANDO FIRMA DE ASIGNACION DE GIRO (ESPERANDO RECEPCION)"
+        "fecha": "2026-12-22",
+        "oficina": "MEP",
+        "descripcion": "ESPERANDO ENVIO A COMISION (ESPERANDO RECEPCION)"
       },
       "evidencia_sancion": false,
       "fuentes_sancion": [],
@@ -222,14 +222,14 @@
       "tipo_oficial": "DECLARACION",
       "estado_actual": "ingresado",
       "etapa_ciclo": "en_comision",
-      "ubicacion": "SP",
+      "ubicacion": "MEP",
       "giros": [
         "(GIRO AUN NO ASIGNADO)"
       ],
       "ultimo_movimiento": {
-        "fecha": "2026-12-21",
-        "oficina": "SP",
-        "descripcion": "ESPERANDO FIRMA DE ASIGNACION DE GIRO (ESPERANDO RECEPCION)"
+        "fecha": "2026-12-22",
+        "oficina": "MEP",
+        "descripcion": "ESPERANDO ENVIO A COMISION (ESPERANDO RECEPCION)"
       },
       "evidencia_sancion": false,
       "fuentes_sancion": [],

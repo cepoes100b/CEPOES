@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado_en": "2026-12-21T18:50:08-03:00",
+  "actualizado_en": "2026-12-22T17:01:39-03:00",
   "fuente": {
     "organismo": "Legislatura de la Ciudad Autónoma de Buenos Aires",
     "sistema": "Sistema de Consultas Parlamentarias",
@@ -10,23 +10,23 @@
   },
   "periodo_consultado": {
     "desde": "01/01/2026",
-    "hasta": "21/12/2026"
+    "hasta": "22/12/2026"
   },
   "resumen": {
     "sesiones": 13,
     "sesiones_realizadas": 13,
     "registros_presentismo": 783,
-    "asuntos_considerados": 1987,
+    "asuntos_considerados": 1988,
     "votaciones_asuntos": 179,
     "votos_nominales": 10767,
     "expedientes_votados_unicos": 165,
     "fallas": 0,
-    "items_recinto": 1987,
-    "sanciones_expediente": 970,
+    "items_recinto": 1988,
+    "sanciones_expediente": 971,
     "sanciones_despacho": 972,
     "cambios_giro": 45,
     "sanciones_por_alcance": {
-      "definitiva": 946,
+      "definitiva": 947,
       "inicial": 24
     }
   },
@@ -83251,6 +83251,13 @@
           "descripcion": "Resolución nro. 736-2026 / Expediente 3604-D-2026"
         },
         {
+          "id_expediente": "142646",
+          "numero_expediente": "3036-D-2026",
+          "procesado": true,
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 689-2026 / Expediente 3036-D-2026"
+        },
+        {
           "id_expediente": "139856",
           "numero_expediente": "550-D-2026",
           "procesado": true,
@@ -85035,6 +85042,13 @@
           "numero_expediente": "3026-D-2026",
           "tipo": "SANCION DE UN EXPEDIENTE",
           "descripcion": "Resolución nro. 688-2026 / Expediente 3026-D-2026",
+          "alcance": "definitiva"
+        },
+        {
+          "id_expediente": "142646",
+          "numero_expediente": "3036-D-2026",
+          "tipo": "SANCION DE UN EXPEDIENTE",
+          "descripcion": "Resolución nro. 689-2026 / Expediente 3036-D-2026",
           "alcance": "definitiva"
         },
         {
@@ -100444,8 +100458,8 @@
         }
       ],
       "resumen_items_recinto": {
-        "total": 312,
-        "sanciones_expediente": 137,
+        "total": 313,
+        "sanciones_expediente": 138,
         "sanciones_despacho": 174,
         "cambios_giro": 1
       }
@@ -100478,7 +100492,10 @@
           "url": "https://parlamentaria.legislatura.gob.ar/pages/download.aspx?IdDoc=229566"
         },
         "version_taquigrafica": null,
-        "asuntos_considerados": null
+        "asuntos_considerados": {
+          "id_documento": "230074",
+          "url": "https://parlamentaria.legislatura.gob.ar/pages/download.aspx?IdDoc=230074"
+        }
       },
       "urls": {
         "votaciones": "https://parlamentaria.legislatura.gob.ar/pages/sesion_votaciones.aspx?IdSesion=1356",
@@ -114653,7 +114670,7 @@
     "tipos_oficiales_observados": {
       "cambio de giro": 45,
       "sancion de un despacho": 972,
-      "sancion de un expediente": 970
+      "sancion de un expediente": 971
     },
     "alcance_sancion": "inicial, definitiva o no_especificada según descripción oficial"
   }

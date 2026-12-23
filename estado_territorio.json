@@ -6,7 +6,7 @@
       "resource_name": "Padrón de Establecimientos Educativos (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-educacion/establecimientos-educativos/padron-establecimientos.csv",
       "source_last_modified": "2026-12-17T13:59:36.748459",
-      "downloaded_at": 1797980364,
+      "downloaded_at": 1798066334,
       "bytes": 1084106
     },
     "cesac": {
@@ -15,7 +15,7 @@
       "resource_name": "Centros de Salud y Acción Comunitaria (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-salud/centros-salud-accion-comunitaria-cesac/centros_salud_nivel_1_cesac.csv",
       "source_last_modified": "2020-09-04T00:00:00",
-      "downloaded_at": 1797980365,
+      "downloaded_at": 1798066335,
       "bytes": 21274
     },
     "hospitales": {
@@ -24,7 +24,7 @@
       "resource_name": "Hospitales (XLSX)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-salud/hospitales/hospitales.xlsx",
       "source_last_modified": "2025-01-29T00:00:00",
-      "downloaded_at": 1797980366,
+      "downloaded_at": 1798066336,
       "bytes": 10400
     },
     "espacios_verdes": {
@@ -33,7 +33,7 @@
       "resource_name": "Espacios Verdes Públicos (XLSX)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-de-desarrollo-urbano/espacios-verdes/espacio_verde_publico.xlsx",
       "source_last_modified": "2022-07-12T00:00:00",
-      "downloaded_at": 1797980377,
+      "downloaded_at": 1798066350,
       "bytes": 3911326
     },
     "centros_medicos_barriales": {
@@ -42,7 +42,7 @@
       "resource_name": "Centros médicos barriales (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-salud/centros-medicos-barriales/centros_medicos_barriales.csv",
       "source_last_modified": "2026-12-17T13:57:22.912039",
-      "downloaded_at": 1797980378,
+      "downloaded_at": 1798066353,
       "bytes": 3888
     },
     "salud_privada": {
@@ -51,7 +51,7 @@
       "resource_name": "Centros de Salud Privados (XLSX)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-salud/centros-salud-privados/centros_de_salud_privado.xlsx",
       "source_last_modified": "2024-08-23T00:00:00",
-      "downloaded_at": 1797980379,
+      "downloaded_at": 1798066354,
       "bytes": 21529
     },
     "estaciones_saludables": {
@@ -60,7 +60,7 @@
       "resource_name": "Estaciones Saludables (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/vicejefatura-de-gobierno/estaciones-saludables/estaciones_saludables.csv",
       "source_last_modified": "2026-12-17T13:59:38.410852",
-      "downloaded_at": 1797980379,
+      "downloaded_at": 1798066355,
       "bytes": 8446
     },
     "bibliotecas": {
@@ -69,7 +69,7 @@
       "resource_name": "Bibliotecas (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-cultura/bibliotecas/bibliotecas.csv",
       "source_last_modified": "2025-03-20T00:00:00",
-      "downloaded_at": 1797980380,
+      "downloaded_at": 1798066357,
       "bytes": 14820
     },
     "espacios_culturales": {
@@ -78,7 +78,7 @@
       "resource_name": "Espacios culturales (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-cultura/espacios-culturales/espacios-culturales.csv",
       "source_last_modified": "2026-12-17T14:08:39.175898",
-      "downloaded_at": 1797980382,
+      "downloaded_at": 1798066359,
       "bytes": 724491
     },
     "instituciones_colectividades": {
@@ -87,7 +87,7 @@
       "resource_name": "Instituciones de Colectividades",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/vicejefatura-de-gobierno/instituciones-colectividades/instituciones-de-colectividades.csv",
       "source_last_modified": "2019-04-22T17:37:28.113383",
-      "downloaded_at": 1797980383,
+      "downloaded_at": 1798066360,
       "bytes": 194698
     },
     "polideportivos": {
@@ -96,7 +96,7 @@
       "resource_name": "Polideportivos (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/vicejefatura-de-gobierno/polideportivos/polideportivos.csv",
       "source_last_modified": "2026-12-17T13:59:42.366047",
-      "downloaded_at": 1797980384,
+      "downloaded_at": 1798066362,
       "bytes": 3797
     },
     "programas_deportivos": {
@@ -105,7 +105,7 @@
       "resource_name": "Programas deportivos",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/vicejefatura-de-gobierno/programas-deportivos/programas_deportivos.csv",
       "source_last_modified": "2019-04-22T12:42:11.078268",
-      "downloaded_at": 1797980385,
+      "downloaded_at": 1798066363,
       "bytes": 37826
     },
     "clubes": {
@@ -114,7 +114,7 @@
       "resource_name": "Clubes (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/vicejefatura-de-gobierno/clubes/clubes.csv",
       "source_last_modified": "2025-03-26T00:00:00",
-      "downloaded_at": 1797980386,
+      "downloaded_at": 1798066364,
       "bytes": 102960
     },
     "estadios": {
@@ -123,7 +123,7 @@
       "resource_name": "Estadios (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/vicejefatura-de-gobierno/estadios/estadios.csv",
       "source_last_modified": "2026-12-17T14:49:59.307463",
-      "downloaded_at": 1797980387,
+      "downloaded_at": 1798066366,
       "bytes": 10181
     },
     "cpi": {
@@ -132,7 +132,7 @@
       "resource_name": "Centros de Primera Infancia (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/centros-primera-infancia/centros_de_primera_infancia.csv",
       "source_last_modified": "2026-12-17T13:59:30.877099",
-      "downloaded_at": 1797980387,
+      "downloaded_at": 1798066367,
       "bytes": 13463
     },
     "caf": {
@@ -141,7 +141,7 @@
       "resource_name": "Centros de acción familiar (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/centros-de-accion-familiar/centros_de_accion_familiar.csv",
       "source_last_modified": "2021-04-09T00:00:00",
-      "downloaded_at": 1797980388,
+      "downloaded_at": 1798066368,
       "bytes": 1906
     },
     "casas_nnya": {
@@ -150,7 +150,7 @@
       "resource_name": "Casas de Niñas, Niños y/o Adolescentes (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/casas-ninas-ninos-adolescentes/casas-de-ninas-ninos-yo-adolescentes.csv",
       "source_last_modified": "2019-04-23T16:49:13.317363",
-      "downloaded_at": 1797980389,
+      "downloaded_at": 1798066369,
       "bytes": 4274
     },
     "hogares_paradores": {
@@ -159,7 +159,7 @@
       "resource_name": "Hogares y paradores (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/hogares-paradores/hogares-paradores.csv",
       "source_last_modified": "2024-08-29T00:00:00",
-      "downloaded_at": 1797980390,
+      "downloaded_at": 1798066370,
       "bytes": 6010
     },
     "comisarias": {
@@ -168,7 +168,7 @@
       "resource_name": "Comisarías Policía de la Ciudad",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-justicia-y-seguridad/comisarias-policia-ciudad/comisarias_policia.csv",
       "source_last_modified": "2026-12-17T13:59:33.086806",
-      "downloaded_at": 1797980391,
+      "downloaded_at": 1798066371,
       "bytes": 10372
     },
     "bomberos": {
@@ -177,7 +177,7 @@
       "resource_name": "Cuarteles y Destacamentos de Bomberos (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-justicia-y-seguridad/cuarteles-destacamentos-bomberos/cuarteles_destacamentos_bomberos.csv",
       "source_last_modified": "2026-12-17T13:59:34.054976",
-      "downloaded_at": 1797980391,
+      "downloaded_at": 1798066372,
       "bytes": 6004
     },
     "subte_bocas": {
@@ -186,7 +186,7 @@
       "resource_name": "Bocas de Subte",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/sbase/bocas-subte/bocas-de-subte.csv",
       "source_last_modified": "2019-09-13T17:06:07.711481",
-      "downloaded_at": 1797980392,
+      "downloaded_at": 1798066373,
       "bytes": 85642
     },
     "ecobici": {
@@ -195,7 +195,7 @@
       "resource_name": "Estaciones de bicicletas públicas (nuevo sistema)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/transporte-y-obras-publicas/estaciones-bicicletas-publicas/nuevas-estaciones-bicicletas-publicas.csv",
       "source_last_modified": "2019-11-28T16:11:26.364119",
-      "downloaded_at": 1797980393,
+      "downloaded_at": 1798066375,
       "bytes": 31059
     },
     "ferrocarril": {
@@ -204,7 +204,7 @@
       "resource_name": "Estaciones de Ferrocarril (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/transporte-y-obras-publicas/estaciones-ferrocarril/estaciones_ferroviarias.csv",
       "source_last_modified": "2019-09-16T14:43:47.238268",
-      "downloaded_at": 1797980394,
+      "downloaded_at": 1798066376,
       "bytes": 35537
     },
     "taxis": {
@@ -213,7 +213,7 @@
       "resource_name": "Paradas de Taxis (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/transporte-y-obras-publicas/paradas-taxis/paradas_taxis.csv",
       "source_last_modified": "2024-08-26T00:00:00",
-      "downloaded_at": 1797980395,
+      "downloaded_at": 1798066377,
       "bytes": 30324
     },
     "bicicleteros": {
@@ -222,7 +222,7 @@
       "resource_name": "Bicicleteros",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/transporte-y-obras-publicas/bicicleteros-via-publica/bicicleteros.csv",
       "source_last_modified": "2019-04-23T17:01:34.391310",
-      "downloaded_at": 1797980396,
+      "downloaded_at": 1798066378,
       "bytes": 134530
     },
     "puntos_verdes": {
@@ -231,7 +231,7 @@
       "resource_name": "Puntos Verdes (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/agencia-de-proteccion-ambiental/puntos-verdes/puntos_verdes.csv",
       "source_last_modified": "2026-12-17T13:59:43.757846",
-      "downloaded_at": 1797980397,
+      "downloaded_at": 1798066380,
       "bytes": 8522
     },
     "fiab": {
@@ -240,7 +240,7 @@
       "resource_name": "Ferias Itinerantes de Abastecimiento Barrial",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-espacio-publico-e-higiene-urbana/ferias-mercados/ferias-itinerantes-de-abastecimiento-barrial.csv",
       "source_last_modified": "2026-12-17T14:05:39.580882",
-      "downloaded_at": 1797980398,
+      "downloaded_at": 1798066381,
       "bytes": 44899
     },
     "mercados": {
@@ -249,7 +249,7 @@
       "resource_name": "Mercados",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-espacio-publico-e-higiene-urbana/ferias-mercados/mercados.csv",
       "source_last_modified": "2026-12-17T14:05:39.580882",
-      "downloaded_at": 1797980399,
+      "downloaded_at": 1798066382,
       "bytes": 621
     },
     "sedes_comunales": {
@@ -258,7 +258,7 @@
       "resource_name": "Sedes Comunales",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-educacion/sedes-comunales/sedes_comunales.csv",
       "source_last_modified": "2026-12-17T14:05:35.723301",
-      "downloaded_at": 1797980400,
+      "downloaded_at": 1798066384,
       "bytes": 6400
     },
     "centros_integracion_laboral": {
@@ -267,7 +267,7 @@
       "resource_name": "Centros de Integración Laboral (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-justicia-y-seguridad/centros-integracion-laboral/centros_integracion_laboral.csv",
       "source_last_modified": "2019-04-23T16:43:22.693502",
-      "downloaded_at": 1797980400,
+      "downloaded_at": 1798066385,
       "bytes": 2206
     },
     "centros_jubilados": {
@@ -276,7 +276,7 @@
       "resource_name": "Centros de Jubilados (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/centros-jubilados/centros_de_jubilados.csv",
       "source_last_modified": "2026-12-17T14:02:05.796740",
-      "downloaded_at": 1797980402,
+      "downloaded_at": 1798066389,
       "bytes": 156777
     },
     "centros_dia": {
@@ -285,7 +285,7 @@
       "resource_name": "Centros de Día (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/centros-dia/centros_de_dia_para_personas_mayores.csv",
       "source_last_modified": "2026-12-17T13:57:21.768097",
-      "downloaded_at": 1797980403,
+      "downloaded_at": 1798066390,
       "bytes": 6542
     },
     "hogares_permanentes": {
@@ -294,7 +294,7 @@
       "resource_name": "Hogares Permanentes (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/hogares-permanentes/hogares_permanentes_para_personas_mayores.csv",
       "source_last_modified": "2021-04-29T00:00:00",
-      "downloaded_at": 1797980404,
+      "downloaded_at": 1798066391,
       "bytes": 1067
     },
     "geriatricos": {
@@ -303,7 +303,7 @@
       "resource_name": "Geriátricos",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-justicia-y-seguridad/geriatricos/geriatricos.csv",
       "source_last_modified": "2026-12-17T13:59:39.286661",
-      "downloaded_at": 1797980405,
+      "downloaded_at": 1798066392,
       "bytes": 83700
     },
     "cim": {
@@ -312,7 +312,7 @@
       "resource_name": "Centros Integrales de la Mujer (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/centros-integrales-mujer/centros_integrales_de_la_mujer.csv",
       "source_last_modified": "2026-12-17T13:57:22.335148",
-      "downloaded_at": 1797980405,
+      "downloaded_at": 1798066393,
       "bytes": 5211
     },
     "cdi": {
@@ -321,7 +321,7 @@
       "resource_name": "Centros de Desarrollo Infantil (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/centros-desarrollo-infantil/centros_de_desarrollo_infantil.csv",
       "source_last_modified": "2026-12-17T14:02:05.333128",
-      "downloaded_at": 1797980406,
+      "downloaded_at": 1798066394,
       "bytes": 5417
     },
     "jardines_comunitarios": {
@@ -330,7 +330,7 @@
       "resource_name": "Jardines Comunitarios",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/jardines-comunitarios/jardin_comunitario.csv",
       "source_last_modified": "2021-04-09T00:00:00",
-      "downloaded_at": 1797980407,
+      "downloaded_at": 1798066395,
       "bytes": 5366
     },
     "juegotecas": {
@@ -339,7 +339,7 @@
       "resource_name": "Juegotecas Barriales",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/juegotecas-barriales/juegotecas-barriales.csv",
       "source_last_modified": "2026-12-09T18:36:59.845834",
-      "downloaded_at": 1797980408,
+      "downloaded_at": 1798066396,
       "bytes": 31883
     },
     "veterinaria": {
@@ -348,7 +348,7 @@
       "resource_name": "Centros de Atención Veterinaria (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/agencia-de-proteccion-ambiental/centros-atencion-veterinaria/centros-de-atencion-veterinaria.csv",
       "source_last_modified": "2026-12-17T14:06:31.718184",
-      "downloaded_at": 1797980409,
+      "downloaded_at": 1798066397,
       "bytes": 3668
     },
     "monumentos": {
@@ -357,7 +357,7 @@
       "resource_name": "Monumentos",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-espacio-publico-e-higiene-urbana/monumentos/monumentos.csv",
       "source_last_modified": "2026-12-17T14:06:37.751217",
-      "downloaded_at": 1797980410,
+      "downloaded_at": 1798066399,
       "bytes": 476457
     },
     "murales": {
@@ -366,7 +366,7 @@
       "resource_name": "Murales (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-cultura/murales/murales.csv",
       "source_last_modified": "2026-12-09T18:37:17.239201",
-      "downloaded_at": 1797980411,
+      "downloaded_at": 1798066400,
       "bytes": 94930
     },
     "lugares_culto": {
@@ -375,7 +375,7 @@
       "resource_name": "Lugares de Culto",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/secretaria-general-y-relaciones-internacionales/lugares-culto/lugares-de-culto.csv",
       "source_last_modified": "2019-04-23T17:03:18.609843",
-      "downloaded_at": 1797980412,
+      "downloaded_at": 1798066401,
       "bytes": 109188
     },
     "registro_civil": {
@@ -384,7 +384,7 @@
       "resource_name": "Sedes Registro Civil",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-gobierno/registro-civil/sedes-registro-civil.csv",
       "source_last_modified": "2026-11-25T18:53:33.913408",
-      "downloaded_at": 1797980413,
+      "downloaded_at": 1798066402,
       "bytes": 3854
     },
     "cdr": {
@@ -393,7 +393,7 @@
       "resource_name": "Centros de Documentación Rápida",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-gobierno/registro-civil/centros-de-documentacion-rapida.csv",
       "source_last_modified": "2026-11-25T18:53:33.913408",
-      "downloaded_at": 1797980413,
+      "downloaded_at": 1798066403,
       "bytes": 1086
     },
     "registro_hospitales": {
@@ -402,7 +402,7 @@
       "resource_name": "Sedes Registro Civil en Hospitales",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-gobierno/registro-civil/sedes-registro-civil-en-hospitales.csv",
       "source_last_modified": "2026-11-25T18:53:33.913408",
-      "downloaded_at": 1797980414,
+      "downloaded_at": 1798066404,
       "bytes": 1966
     },
     "mpf": {
@@ -411,7 +411,7 @@
       "resource_name": "Dependencias y sedes del Ministerio Público Fiscal (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-justicia-y-seguridad/dependencias-sedes-ministerio-publico-fiscal/oficinas_mpf.csv",
       "source_last_modified": "2026-12-17T13:59:34.684183",
-      "downloaded_at": 1797980415,
+      "downloaded_at": 1798066405,
       "bytes": 3502
     },
     "wifi": {
@@ -420,7 +420,7 @@
       "resource_name": "Sitios de WiFi",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/jefatura-de-gabinete-de-ministros/puntos-wi-fi-publicos/sitios-de-wifi.csv",
       "source_last_modified": "2019-04-23T16:54:04.784193",
-      "downloaded_at": 1797980416,
+      "downloaded_at": 1798066406,
       "bytes": 178227
     },
     "estaciones_servicio": {
@@ -429,7 +429,7 @@
       "resource_name": "Estaciones de servicio (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/innovacion-transformacion-digital/estaciones-servicio/estaciones_servicio_caba.csv",
       "source_last_modified": "2019-05-09T12:27:50.626969",
-      "downloaded_at": 1797980417,
+      "downloaded_at": 1798066407,
       "bytes": 44401
     },
     "vtv": {
@@ -438,7 +438,7 @@
       "resource_name": "Verificación Técnica Vehicular (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/transporte-y-obras-publicas/verificacion-tecnica-vehicular-vtv/verificacion-tecnica-vehicular.csv",
       "source_last_modified": "2019-04-22T12:10:07.478631",
-      "downloaded_at": 1797980418,
+      "downloaded_at": 1798066408,
       "bytes": 1712
     },
     "garajes": {
@@ -447,7 +447,7 @@
       "resource_name": "Garajes Comerciales",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/transporte-y-obras-publicas/garajes-comerciales/garajes-comerciales.csv",
       "source_last_modified": "2019-09-16T15:05:55.456169",
-      "downloaded_at": 1797980419,
+      "downloaded_at": 1798066409,
       "bytes": 300850
     },
     "motos_publico": {
@@ -456,7 +456,7 @@
       "resource_name": "Estacionamientos de Motos - Público",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/transporte-y-obras-publicas/estacionamientos-motos/estacionamientos-de-motos-publico.csv",
       "source_last_modified": "2026-12-09T18:36:35.668288",
-      "downloaded_at": 1797980419,
+      "downloaded_at": 1798066410,
       "bytes": 8936
     },
     "motos_privado": {
@@ -465,7 +465,7 @@
       "resource_name": "Estacionamientos de Motos - Privado",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/transporte-y-obras-publicas/estacionamientos-motos/estacionamientos-de-motos-privado.csv",
       "source_last_modified": "2026-12-09T18:36:35.668288",
-      "downloaded_at": 1797980420,
+      "downloaded_at": 1798066411,
       "bytes": 2655
     },
     "cajones_motos": {
@@ -474,7 +474,7 @@
       "resource_name": "Cajones para Estacionamiento de Motos",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/cajones-para-estacionamiento-de-motos/cajones-para-estacionamiento-de-motos.csv",
       "source_last_modified": "2019-09-13T17:46:15.421585",
-      "downloaded_at": 1797980421,
+      "downloaded_at": 1798066412,
       "bytes": 3782
     },
     "carga_descarga": {
@@ -483,7 +483,7 @@
       "resource_name": "Cajones para Carga y Descarga",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/transporte-y-obras-publicas/cajones-para-carga-descarga/cajones-para-carga-y-descarga.csv",
       "source_last_modified": "2019-09-16T13:29:36.089527",
-      "downloaded_at": 1797980422,
+      "downloaded_at": 1798066413,
       "bytes": 199625
     },
     "vados": {
@@ -492,7 +492,7 @@
       "resource_name": "Vados (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-espacio-publico-e-higiene-urbana/vados/vados.csv",
       "source_last_modified": "2019-09-17T14:58:41.671543",
-      "downloaded_at": 1797980429,
+      "downloaded_at": 1798066422,
       "bytes": 8755817
     },
     "licencias_conducir": {
@@ -501,7 +501,7 @@
       "resource_name": "Licencias de conducir",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/transporte-y-obras-publicas/licencias-conducir/licencias-de-conducir.csv",
       "source_last_modified": "2019-04-22T14:28:29.976042",
-      "downloaded_at": 1797980430,
+      "downloaded_at": 1798066423,
       "bytes": 4810
     },
     "puestos_flores": {
@@ -510,7 +510,7 @@
       "resource_name": "Permisos de uso del espacio público - Puestos de Flores (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/jefatura-de-gabinete-de-ministros/puestos-de-flores/puestos-flores.csv",
       "source_last_modified": "2023-03-17T00:00:00",
-      "downloaded_at": 1797980431,
+      "downloaded_at": 1798066424,
       "bytes": 61423
     },
     "puestos_diarios": {
@@ -519,7 +519,7 @@
       "resource_name": "Puestos de Diario",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/atencion-ciudadana/puestos-de-diarios/permisos_diarios.csv",
       "source_last_modified": "2021-06-14T00:00:00",
-      "downloaded_at": 1797980431,
+      "downloaded_at": 1798066425,
       "bytes": 19748
     },
     "nido": {
@@ -528,7 +528,7 @@
       "resource_name": "Núcleo de Inclusión y Desarrollo de Oportunidades",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-desarrollo-humano-y-habitat/portales-inclusivos/nidos.csv",
       "source_last_modified": "2023-04-26T00:00:00",
-      "downloaded_at": 1797980432,
+      "downloaded_at": 1798066426,
       "bytes": 1144
     },
     "embajadas": {
@@ -537,7 +537,7 @@
       "resource_name": "Embajadas (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/jefatura-de-gabinete-de-ministros/embajadas/embajadas.csv",
       "source_last_modified": "2026-12-17T13:59:36.068601",
-      "downloaded_at": 1797980433,
+      "downloaded_at": 1798066427,
       "bytes": 19604
     },
     "consulados": {
@@ -546,7 +546,7 @@
       "resource_name": "Consulados (CSV)",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/jefatura-de-gabinete-de-ministros/consulados/consulados.csv",
       "source_last_modified": "2026-12-17T13:59:33.527563",
-      "downloaded_at": 1797980434,
+      "downloaded_at": 1798066428,
       "bytes": 15820
     },
     "edificios_publicos": {
@@ -555,7 +555,7 @@
       "resource_name": "Edificios Publicos del GCBA",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-economia-y-finanzas/edificios-publicos/edificios-publicos-del-gcba.csv",
       "source_last_modified": "2026-12-15T12:13:27.119185",
-      "downloaded_at": 1797980435,
+      "downloaded_at": 1798066429,
       "bytes": 85435
     },
     "rampas_accesibilidad": {
@@ -564,9 +564,9 @@
       "resource_name": "Rampas de accesibilidad - Relevamiento 2016",
       "resource_url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-espacio-publico-e-higiene-urbana/rampas-accesibilidad/rampas-de-accesibilidad-relevamiento-2016.csv",
       "source_last_modified": "2019-04-23T17:00:42.759685",
-      "downloaded_at": 1797980436,
+      "downloaded_at": 1798066431,
       "bytes": 380617
     }
   },
-  "updated_at": 1797980436
+  "updated_at": 1798066431
 }

@@ -15,6 +15,8 @@ DATA=Path('deploy/site-overlay/assets/data/natalidad.json')
 ROOT=Path('natalidad.json')
 DEIS='https://www.argentina.gob.ar/salud/deis/datos/nacidosvivos'
 UA='CEPOES-data-pipeline/1.0 (+https://cepoes.org)'
+# DEIS, Estadísticas Vitales 2025, Serie 5 n.º 69, Cuadro 1 (pp. 38–39 del PDF).
+DEIS_TOTAL_ANCHORS={2025:401245}
 
 def get(url,timeout=120):
     req=urllib.request.Request(url,headers={'User-Agent':UA,'Accept':'text/html,text/csv,*/*'})
@@ -71,14 +73,31 @@ def parse_total(raw,expected=None):
     print('DEIS diagnóstico · primera fila=',{c:rows[0].get(c) for c in cols})
     return None
 
+def parse_2025(raw):
+    reader=csv.DictReader(io.StringIO(decode(raw)),delimiter=';')
+    fields=['PROVRES','TIPPARTO','SEXO','IMEDAD','ITIEMGEST','IMINSTRUC','IPESONAC','CUENTA']
+    if reader.fieldnames!=fields:raise ValueError('DEIS 2025: esquema inesperado')
+    total=0;seen=set()
+    for row in reader:
+        if None in row or any(not row.get(k) for k in fields) or not re.fullmatch(r'[0-9]+',row['CUENTA']):
+            raise ValueError('DEIS 2025: fila o frecuencia inválida')
+        key=tuple(row[k] for k in fields[:-1])
+        if key in seen:raise ValueError('DEIS 2025: grupo duplicado')
+        seen.add(key);total+=int(row['CUENTA'])
+    return total
+
 def main():
     d=json.loads(DATA.read_text(encoding='utf-8'));links=extract_links(get(DEIS))
     if not links:raise RuntimeError('DEIS: no se detectaron CSV anuales')
-    year,url=links[-1];d['latest_deis_file_year']=year;known={x['year']:x['value'] for x in d['argentina']['births']};expected=known.get(year)
-    try:total=parse_total(get(url),expected)
-    except Exception as exc:print('ADVERTENCIA: no se pudo interpretar CSV DEIS:',exc);total=None
+    year,url=links[-1];d['latest_deis_file_year']=year;known={x['year']:x['value'] for x in d['argentina']['births']};expected=DEIS_TOTAL_ANCHORS.get(year,known.get(year))
+    if expected is None:
+        print(f'DEIS {year}: falta un total oficial de referencia; se conserva la serie')
+        total=None
+    else:
+        raw=get(url)
+        total=parse_2025(raw) if year==2025 else parse_total(raw,expected)
+        if total is None or total!=expected:raise RuntimeError(f'DEIS {year}: {total} != ancla validada {expected}')
     if total is not None:
-        if expected is not None and total!=expected:raise RuntimeError(f'DEIS {year}: {total} != ancla validada {expected}')
         if year not in known:d['argentina']['births'].append({'year':year,'value':total,'source':'DEIS'});d['argentina']['births'].sort(key=lambda x:x['year'])
         d['update_pending']=False
     elif year>max(known):d['update_pending']=True

@@ -3,8 +3,9 @@ import json,sys
 from pathlib import Path
 p=Path('deploy/site-overlay/assets/data/natalidad.json');d=json.loads(p.read_text(encoding='utf-8'));err=[]
 b={x['year']:x['value'] for x in d.get('argentina',{}).get('births',[])}
-for y,v in {2014:777012,2020:533299,2024:413135}.items():
+for y,v in {2014:777012,2020:533299,2024:413135,2025:401245}.items():
     if b.get(y)!=v:err.append(f'Argentina {y}: {b.get(y)} != {v}')
+if len(b)!=len(d['argentina']['births']):err.append('Años nacionales duplicados')
 t={x['year']:x['value'] for x in d.get('caba',{}).get('tgf',[])}
 for y,v in {2014:1.85,2019:1.48,2020:1.20,2022:1.09,2024:0.99,2025:0.90}.items():
     if abs(t.get(y,99)-v)>1e-9:err.append(f'CABA TGF {y}: {t.get(y)} != {v}')

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T23:58:51Z",
-  "latest_deis_file_year": 2024,
+  "generated_at": "2026-12-25T13:34:00Z",
+  "latest_deis_file_year": 2025,
   "update_pending": false,
   "argentina": {
     "births": [
@@ -19,6 +19,11 @@
         "year": 2024,
         "value": 413135,
         "source": "DEIS / UNICEF"
+      },
+      {
+        "year": 2025,
+        "value": 401245,
+        "source": "DEIS"
       }
     ],
     "tgf": [
@@ -191,6 +196,11 @@
       "id": "idecba_tasa_bruta_nat",
       "name": "IDECBA · Tasa bruta de natalidad",
       "url": "https://www.estadisticaciudad.gob.ar/si/dnnya/principal-indicador?indicador=tas_brut_nat"
+    },
+    {
+      "id": "deis_anuario_2025",
+      "name": "DEIS · Estadísticas Vitales 2025 (Cuadro 1)",
+      "url": "https://www.argentina.gob.ar/sites/default/files/anuario_estadisticas_vitales_2025_16122026.pdf#page=38"
     }
   ]
 }

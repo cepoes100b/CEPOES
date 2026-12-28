@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T20:15:51Z",
+  "generated_at": "2026-12-28T21:30:46Z",
   "scope": "CABA",
   "paev": {
     "official_page": "https://buenosaires.gob.ar/gcaba_historico/protocolo-de-acompanamiento-al-embarazo-vulnerable",
@@ -114,13 +114,13 @@
     }
   ],
   "monitoring": {
-    "last_checked_at": "2026-12-21T20:15:51Z",
+    "last_checked_at": "2026-12-28T21:30:46Z",
     "source_hashes": {
-      "paev_gcba": "93118b249b05ed03025aa95b32500b3a1bba5589f8bcd94da269cdb536b8e207",
+      "paev_gcba": "18b3f4a7691e2642128075bf82deff6011c2d484baf56d5cd02663fd24064002",
       "res427": "26dc690f0acdabd577a7fd69cf4dd950051f2a06b7888384c06a1ccb5130c227",
       "anexo427": "0e7817a8d213dfc7ead5b45cbdd59f72d697be760fd16ff2342c3c081e418f61",
       "res489": "850f999c1c402c9168c54400726cd58f5e2fec769d75c1f9c846de7940fec9b7",
-      "idecba_ive": "14f4c50e2f68675a768838c6c0df20e419d6435222de17b7f9c866b15fb358fd",
+      "idecba_ive": "446ab661966cc48562af5d086c70d64821436195670a5b265168c08d3531ecff",
       "idecba_ive_xlsx": "3d286be786834dd6e14f661cfdc1fc2b3579a653390196b736fe056ba6d9f4a9"
     },
     "review_required": true
